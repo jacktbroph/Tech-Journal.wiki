@@ -4,5 +4,5 @@
 ***
 
 # Topics/Terms for the Week
-*  [[pfSense]]
-*
+* [[pfSense]]
+* [[Server Core]]
