@@ -1,1 +1,10 @@
-Welcome to the Tech-Journal wiki!
+# Jack's Tech Journal
+
+## Course Journal
+
+* [[SYS-265]]
+
+
+***
+
+# Topics
