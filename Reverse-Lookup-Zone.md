@@ -1,0 +1,3 @@
+When you install DNS Server role in Windows environment, you will be able to create new zones in either Forward or Reverse Lookup Zones. These two zones serves a different purpose. The first one and the most commonly implemented is Forward Lookup Zones, where translations of a hostname string to IP address is performed. The second one is Reverse Lookup Zones where it does the opposite of the former. Understanding Forward and Reverse Lookup Zones in DNS is the key to successful configuration and helps ensure proper implementation of a DNS server.
+
+Source: http://www.mustbegeek.com/understanding-forward-and-reverse-lookup-zones-in-dns/#.XjNq_mhKguU
