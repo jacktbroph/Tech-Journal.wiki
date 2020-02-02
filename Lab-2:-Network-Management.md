@@ -4,3 +4,6 @@ In this lab we are configuring SNMP on fw01, web01, and ad01. We are also config
 ***
 
 # Topics/Terms for the Week
+* [[Query]]
+* [[SNMP]]
+* [[Community String]]
