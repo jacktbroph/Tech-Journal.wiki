@@ -9,7 +9,7 @@ In this lab we are configuring CentOS 8.
 * Disable remote root ssh access by opening the /etc/ssh/sshd_config' file via nano or vi and change 'PermitRootLogin yes' to 'PermitRootLogin no' and uncomment the line. Also add the line 'AllowUsers jack'
 ## NMCLI Commands
 * View Connections: 'nmcli connection'
-*Change IPv4 Address: 'nmcli con mod <interface> ipv4.addresses <Address/subnet>'
+* Change IPv4 Address: 'nmcli con mod <interface> ipv4.addresses <Address/subnet>'
 
 
 ***
