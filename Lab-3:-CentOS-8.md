@@ -11,5 +11,6 @@ In this lab we are configuring CentOS 8.
 
 ***
 # References
+
 ***
 # Topics/Terms for the Week
