@@ -1,5 +1,5 @@
 # Lab Description
-
+* In this lab we are going to be configuring CentOS 8
 ***
 
 # Lab Notes
@@ -14,6 +14,7 @@
 
 ***
 # References
+* "https://linuxconfig.org/rhel-8-configure-static-ip-address"
 
 ***
 # Topics/Terms for the Week
