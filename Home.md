@@ -3,8 +3,3 @@
 ## Course Journal
 
 * [[SYS-265]]
-
-
-***
-
-# Topics
