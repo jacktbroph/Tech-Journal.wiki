@@ -23,3 +23,4 @@
 # Topics/Terms for the Week
 * [[Cockpit]]
 * [[NMCLI]]
+* [[CentOS 8]]
