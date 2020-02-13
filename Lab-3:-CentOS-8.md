@@ -21,5 +21,5 @@
 
 ***
 # Topics/Terms for the Week
-
 * [[Cockpit]]
+* [[NMCLI]]
