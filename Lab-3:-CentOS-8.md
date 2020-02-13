@@ -1,3 +1,7 @@
+# Lab Description
+
+***
+
 # Lab Notes
 * Set VM Network Adapter to LAN
 * Default CentOS Login: root/Ch@mpl@1n!20
