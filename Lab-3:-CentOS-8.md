@@ -1,5 +1,5 @@
 # Lab Description
-* In this lab we are configuring a new test linux machine; CentOS 8. We are going to set up CentOS Cockpit and add CentOS 8 to our domain as well as adding the Domain Admins group.
+* In this lab we are configuring a new test linux machine; CentOS 8. We are going to set up CentOS Cockpit and add CentOS 8 to our domain as well as adding the Domain Admins group. We are also going to be adding the Dashboard feature to centOS Cockpit so we can monitor Web01 as well.
 ***
 
 # Lab Notes
@@ -21,3 +21,5 @@
 
 ***
 # Topics/Terms for the Week
+
+* [[Cockpit]]
