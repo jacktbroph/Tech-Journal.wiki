@@ -15,6 +15,7 @@
 ***
 # References
 * "https://linuxconfig.org/rhel-8-configure-static-ip-address"
+* "https://computingforgeeks.com/join-centos-rhel-system-to-active-directory-domain/"
 
 ***
 # Topics/Terms for the Week
