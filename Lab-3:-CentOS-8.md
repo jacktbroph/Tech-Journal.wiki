@@ -1,5 +1,5 @@
 # Lab Description
-* In this lab we are going to be configuring CentOS 8
+* In this lab we are configuring a new test linux machine; CentOS 8. We are going to set up CentOS Cockpit and add CentOS 8 to our domain as well as adding the Domain Admins group.
 ***
 
 # Lab Notes
