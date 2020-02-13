@@ -1,5 +1,5 @@
 # Research Results
-#### In centOS 8:
+#### In CentOS 8:
 * YUM package manager is now based on the DNF technology and it provides support for modular content
 * Based on Fedora 28 and upstream kernel 4.18
 * Uses nftables packet filtering framework instead of iptables
