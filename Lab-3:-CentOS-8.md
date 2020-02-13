@@ -7,7 +7,6 @@
 * View Connections: 'nmcli connection'
 * Change IPv4 Address: 'nmcli modify ens192 ipv4.address 10.0.5.234/24'
 * Reset Network: 'nmcli networking off', 'nmcli networking on'
-*
 
 ***
 # References
