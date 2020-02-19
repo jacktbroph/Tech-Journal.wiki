@@ -9,7 +9,9 @@
 #### To Configure IP Address with Netplan:
 * cd /etc/netplan
 * If not found create a new netplan config file named 01-netcfg.yaml
-* 
+* Edit settings netcfg file
+***
+*
 
 ***
 # References
