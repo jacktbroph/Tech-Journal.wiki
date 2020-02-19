@@ -1,5 +1,5 @@
 # Lab Description
-
+* In this lab we are going to be configuring our new ubuntu server named Docker01.
 ***
 # Lab Notes
 * Set Docker01 VM Network to LAN-jack.brophy
