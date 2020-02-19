@@ -41,7 +41,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Open the '/etc/ssh/sshd_config' file
 * Change the value of 'PermitRootLogin' from 'yes' to 'no'
 * Restart the SSH service: 'sudo service ssh restart'
-
+`
 ***
 
 #### Installing Docker:
@@ -62,7 +62,9 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * View System-wide Docker Info: 'docker info'
 
 #### Installing Docker-Compose Package:
-*
+* Install Docker-Compose Package: 'sudo curl -L https://github.com/docker/compose/releases/download/1.25.4/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose'
+* Set Permissions: 'sudo chmod +x /usr/local/bin/docker-compose'
+* Verify Installation: 'docker-compose --version'
 
 ***
 
