@@ -12,6 +12,10 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Edit settings netcfg file
 * Restart Networking: 'sudo netplan apply'
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
+***
+#### To Add A Named Sudo User:
+* 'adduser jack'
+*
 
 ***
 # References
