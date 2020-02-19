@@ -1,5 +1,5 @@
 # Lab Description
-In this lab we are going to be configuring our new ubuntu server named Docker01.
+In this lab we are going to be configuring our new ubuntu server named Docker01. We are then going to install and configure the Docker service.
 
 ***
 
