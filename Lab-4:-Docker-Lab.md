@@ -61,8 +61,10 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * View Options for a Specific Command: 'docker {docker-subcommand} --help'
 * View System-wide Docker Info: 'docker info'
 
-#### Installing Docker-Compose:
+#### Installing Docker-Compose Package:
 * Check  Current Release and Update: 'sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose'
+* Set Permissions: 'sudo chmod +x /usr/local/bin/docker-compose'
+* Verify Installation: 'docker-compose --version'
 
 ***
 
