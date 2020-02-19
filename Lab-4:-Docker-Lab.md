@@ -55,6 +55,8 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Check if Docker is running: 'sudo systemctl status docker'
 * Add Named User to 'docker' Group: 'sudo usermod -aG docker jack'
 * Confirm User Has Been Added to Group: 'id -nG'
+##### Docker Commands:
+
 ***
 
 # References
