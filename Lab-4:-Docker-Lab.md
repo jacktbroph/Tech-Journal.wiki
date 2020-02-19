@@ -10,8 +10,8 @@
 * Change to the netplan directory: 'cd /etc/netplan'
 * If not found create a new netplan config file named 01-netcfg.yaml
 * Edit settings netcfg file
-***
 * Restart Networking: 'sudo netplan apply'
+* If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 
 ***
 # References
