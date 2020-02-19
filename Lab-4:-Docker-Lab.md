@@ -72,7 +72,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Create an Empty Project Directory: 'mkdir WPDir'
 * Inside the directory create a file named 'docker-compose.yml'
 * In the file, insert wordpress blog and MySQL instance
-* 
+* Run: 'docker-compose up -d'
 
 ***
 # References
