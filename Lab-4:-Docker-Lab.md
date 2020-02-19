@@ -14,7 +14,9 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 ***
 #### To Add A Named Sudo User:
+* 'sudo -i'
 * 'adduser jack'
+* Add user to the sudo group: 'usermod -aG sudo jack'
 *
 
 ***
