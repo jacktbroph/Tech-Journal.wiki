@@ -55,10 +55,14 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Check if Docker is running: 'sudo systemctl status docker'
 * Add Named User to 'docker' Group: 'sudo usermod -aG docker jack'
 * Confirm User Has Been Added to Group: 'id -nG'
+
 ##### Docker Commands:
 * View all subcommands: 'docker'
 * View Options for a Specific Command: 'docker {docker-subcommand} --help'
 * View System-wide Docker Info: 'docker info'
+
+#### Installing Docker-Compose:
+* Check  Current Release and Update: 'sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose'
 
 ***
 
