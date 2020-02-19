@@ -4,7 +4,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 ***
 
 # Lab Notes
-* Set Docker01 VM Network to LAN-jack.brophy
+* Set Docker01 VM Network to: LAN-jack.brophy
 * Docker01 IP Address: 10.0.5.12
 * Default Ubuntu Login: champuser/Ch@mpl@1n!20
 
@@ -75,7 +75,8 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 * https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-18-04
-* 
+* https://docs.docker.com/engine/reference/commandline/run/
+*
 
 ***
 
