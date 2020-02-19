@@ -53,7 +53,8 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Confirm that you are installing from the Docker repo: 'apt-cache policy docker-ce'
 * Install Docker: 'sudo apt install docker-ce'
 * Check if Docker is running: 'sudo systemctl status docker'
-
+* Add Named User to 'docker' Group: 'sudo usermod -aG docker jack'
+* Confirm User Has Been Added to Group: 'id -nG'
 ***
 
 # References
