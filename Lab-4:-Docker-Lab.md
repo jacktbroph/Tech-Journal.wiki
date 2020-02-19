@@ -5,12 +5,15 @@
 * Set Docker01 VM Network to LAN-jack.brophy
 * Docker01 IP Address: 10.0.5.12
 * Default Ubuntu Login: champuser/Ch@mpl@1n!20
-#### To Configure IP Address:
+
+#### To Configure IP Address with Netplan:
 * cd /etc/netplan
-* If not found create file named 01-netcfg.yaml
+* If not found create a new netplan config file named 01-netcfg.yaml
+*
 
 ***
 # References
+* https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
 
 ***
 # Topics/Terms for the Week
