@@ -50,6 +50,9 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * 'curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -'
 * 'sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"'
 * 'sudo apt update'
+* Confirm that you are installing from the Docker repo: 'apt-cache policy docker-ce'
+* Install Docker: 'sudo apt install docker-ce'
+* Check if Docker is running: 'sudo systemctl status docker'
 
 ***
 
