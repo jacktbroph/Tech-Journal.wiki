@@ -22,6 +22,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 ***
 # References
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
+* https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
 
 ***
 # Topics/Terms for the Week
