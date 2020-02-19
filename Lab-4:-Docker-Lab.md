@@ -44,7 +44,8 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 
 ***
 
-#### Installing Docker
+#### Installing Docker:
+* Update Existing Packages with: 'sudo apt update'
 *
 
 ***
