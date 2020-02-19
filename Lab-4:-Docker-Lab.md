@@ -1,32 +1,42 @@
 # Lab Description
 In this lab we are going to be configuring our new ubuntu server named Docker01.
+
 ***
+
 # Lab Notes
 * Set Docker01 VM Network to LAN-jack.brophy
 * Docker01 IP Address: 10.0.5.12
 * Default Ubuntu Login: champuser/Ch@mpl@1n!20
+
 ***
+
 #### To Configure IP Address with Netplan:
 * Change to the netplan directory: 'cd /etc/netplan'
 * If not found create a new netplan config file named 01-netcfg.yaml
 * Edit settings netcfg file
 * Restart Networking: 'sudo netplan apply'
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
+
 ***
+
 #### To Add A Named Sudo User:
 * 'sudo -i'
 * 'adduser jack'
 * Add user to the sudo group: 'usermod -aG sudo jack'
+
 ***
+
 #### To Set New Hostname:
 * 'sudo hostnamectl set-hostname docker01-jack'
 * Edit the file '/etc/hosts' and change 'ubuntu' to 'docker01-jack'
 *
 
 ***
+
 # References
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
 * https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
 
 ***
+
 # Topics/Terms for the Week
