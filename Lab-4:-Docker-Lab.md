@@ -26,6 +26,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 
 ***
 
+
 #### To Set New Hostname:
 * 'sudo hostnamectl set-hostname docker01-jack'
 * Edit the file '/etc/hosts' and change 'ubuntu' to 'docker01-jack'
@@ -33,6 +34,13 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Open the cloud.cfg file: 'sudo nano /etc/cloud/cloud.cfg'
 * Change the value of 'preserve_hostname' from 'false' to 'true'
 * Confirm change with 'hostnamectl'
+
+***
+
+#### To Disable Remote Root SSH:
+* Open the '/etc/ssh/sshd_config' file
+* Change the value of 'PermitRootLogin' from 'yes' to 'no'
+* Restart the SSH service: 'service ssh restart'
 
 ***
 
