@@ -32,7 +32,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Check for the cloud-init package: 'ls -l /etc/cloud/cloud.cfg' (it should be installed by default)
 * Open the cloud.cfg file: 'sudo nano /etc/cloud/cloud.cfg'
 * Change the value of 'preserve_hostname' from 'false' to 'true'
-
+* Confirm change with 'hostnamectl'
 
 ***
 
