@@ -17,7 +17,9 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * 'sudo -i'
 * 'adduser jack'
 * Add user to the sudo group: 'usermod -aG sudo jack'
-*
+***
+#### To Set New Hostname:
+* 
 
 ***
 # References
