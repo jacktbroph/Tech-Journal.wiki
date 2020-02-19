@@ -56,12 +56,15 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Add Named User to 'docker' Group: 'sudo usermod -aG docker jack'
 * Confirm User Has Been Added to Group: 'id -nG'
 ##### Docker Commands:
+* View all subcommands: 'docker'
+* View Options for a Specific Command: 'docker {docker-subcommand} --help'
+* View System-wide Docker Info: 'docker info'
 
 ***
 
 # References
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
-* https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
+* https://linuxize.com/post/how-to-create-a-sudo-user-on-Ubuntu/
 * https://linuxize.com/post/how-to-change-hostname-on-ubuntu-18-04/
 * https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root
 * https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
