@@ -40,7 +40,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 #### To Disable Remote Root SSH:
 * Open the '/etc/ssh/sshd_config' file
 * Change the value of 'PermitRootLogin' from 'yes' to 'no'
-* Restart the SSH service: 'service ssh restart'
+* Restart the SSH service: 'sudo service ssh restart'
 
 ***
 
