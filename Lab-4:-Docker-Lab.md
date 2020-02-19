@@ -19,7 +19,9 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Add user to the sudo group: 'usermod -aG sudo jack'
 ***
 #### To Set New Hostname:
-* 
+* 'sudo hostnamectl set-hostname docker01-jack'
+* Edit the file '/etc/hosts' and change 'ubuntu' to 'docker01-jack'
+*
 
 ***
 # References
