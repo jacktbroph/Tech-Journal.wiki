@@ -57,6 +57,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
 * https://linuxize.com/post/how-to-change-hostname-on-ubuntu-18-04/
 * https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root
+* https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 
 ***
 
