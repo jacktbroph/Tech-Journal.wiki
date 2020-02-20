@@ -91,4 +91,4 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 # Topics/Terms for the Week
 * [[Wordpress]]
 * [[Docker-Composer]]
-* [[
+* [[Netplan]]
