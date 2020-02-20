@@ -9,7 +9,9 @@
 * Create a directory within your local repo to capture configuration info
 * Create README.md file with: 'echo "docker01 configuration" >> README.md'
 * Add with: 'git add .'
-* Configure email with: 'git config user.email jack.brophy@mymail.champlain.edu'
+* Configure email: 'git config user.email jack.brophy@mymail.champlain.edu'
+* Configure username: 'git config user.name jacktbroph'
+* Commit the changes: 'git commit -m "added a README file"'
 *
 
 ***
