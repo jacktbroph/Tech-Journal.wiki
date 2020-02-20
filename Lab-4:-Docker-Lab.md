@@ -41,7 +41,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Open the '/etc/ssh/sshd_config' file
 * Change the value of 'PermitRootLogin' from 'yes' to 'no'
 * Restart the SSH service: 'sudo service ssh restart'
-`
+
 ***
 
 #### Installing Docker:
@@ -73,6 +73,7 @@ In this lab we are going to be configuring our new ubuntu server named Docker01.
 * Inside the directory create a file named 'docker-compose.yml'
 * In the file, insert wordpress blog and MySQL instance
 * Run: 'docker-compose up -d'
+* Access the Wordpress from a browser using the hostname: 'http://docker01-jack:8000/'
 
 ***
 # References
