@@ -19,4 +19,5 @@ docker-compose.yml docker.txt hosts Tech-Journal
 ***
 
 # Sources
-*
+* https://www.cyberciti.biz/faq/copy-command/
+* 
