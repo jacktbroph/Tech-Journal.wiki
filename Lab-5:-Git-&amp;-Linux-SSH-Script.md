@@ -12,7 +12,7 @@
 * Configure email: 'git config user.email jack.brophy@mymail.champlain.edu'
 * Configure username: 'git config user.name jacktbroph'
 * Commit the changes: 'git commit -m "added a README file"'
-*
+* Push the repo to GitHub: 'git push'
 
 ***
 
