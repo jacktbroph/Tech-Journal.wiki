@@ -8,6 +8,8 @@
 * Pull your GitHub repo down to docker01: 'git clone https://github.com/jacktbroph/Tech-Journal'
 * Create a directory within your local repo to capture configuration info
 * Create README.md file with: 'echo "docker01 configuration" >> README.md'
+* Add with: 'git add .'
+* Configure email with: 'git config user.email jack.brophy@mymail.champlain.edu'
 *
 
 ***
