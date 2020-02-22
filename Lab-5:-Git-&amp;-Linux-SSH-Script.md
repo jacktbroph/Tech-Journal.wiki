@@ -13,11 +13,14 @@ docker-compose.yml docker.txt hosts Tech-Journal
 * Add with: 'git add .'
 * Configure email: 'git config user.email jack.brophy@mymail.champlain.edu'
 * Configure username: 'git config user.name jacktbroph'
-* Commit the changes: 'git commit -m "added a README file"'
+* Commit the changes with a message: 'git commit -m "added a README file"'
 * Push the repo to GitHub: 'git push'
+* Add your hostname to a README file: 'echo $HOSTNAME >> README.md'
+* 
 
 ***
 
 # Sources
 * https://www.cyberciti.biz/faq/copy-command/
-* 
+* https://www.systutorials.com/how-to-get-the-hostname-of-the-node-in-bash/
+*
