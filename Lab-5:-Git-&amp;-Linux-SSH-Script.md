@@ -16,7 +16,8 @@ docker-compose.yml docker.txt hosts Tech-Journal
 * Commit the changes with a message: 'git commit -m "added a README file"'
 * Push the repo to GitHub: 'git push'
 * Add your hostname to a README file: 'echo $HOSTNAME >> README.md'
-* 
+* Install Git on web01: 'sudo yum isntall git'
+*
 
 ***
 
