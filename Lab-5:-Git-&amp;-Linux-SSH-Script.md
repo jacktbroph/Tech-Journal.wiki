@@ -1,5 +1,5 @@
 # Lab Description
-* In this lab we will be working more in depth with Git. We will be adding configurations, source files, and scripts to our repository. We will pull our Teach-Journal repo to docker01 and mgmt01.
+* In this lab we will be working more in depth with Git. We will be adding configurations, source files, and scripts to our repository. We will pull our Teach-Journal repo to docker01, mgmt01 and web01.
 
 ***
 
