@@ -19,12 +19,10 @@ docker-compose.yml docker.txt hosts Tech-Journal
 * Install Git on web01: 'sudo yum install git'
 * Clone your Tech-Journal repo to web01: 'git clone https://github.com/jacktbroph/Tech-Journal'
 ### Create Script to Harden SSH
-Inside secure-ssh.sh:
-*
 
 ***
 
 # Sources
 * https://www.cyberciti.biz/faq/copy-command/
 * https://www.systutorials.com/how-to-get-the-hostname-of-the-node-in-bash/
-*
+* https://plone.lucidsolutions.co.nz/linux/io/simple-bash-script-to-create-a-user-with-ssh-key
