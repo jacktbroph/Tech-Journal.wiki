@@ -18,8 +18,9 @@ docker-compose.yml docker.txt hosts Tech-Journal
 * Add your hostname to a README file: 'echo $HOSTNAME >> README.md'
 * Install Git on web01: 'sudo yum install git'
 * Clone your Tech-Journal repo to web01: 'git clone https://github.com/jacktbroph/Tech-Journal'
-### Create Script to Harden SSH:
-
+### Create Script to Harden SSH
+Inside secure-ssh.sh:
+*
 
 ***
 
