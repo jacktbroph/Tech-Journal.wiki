@@ -22,6 +22,14 @@
 * Change the value of 'preserve_hostname' from 'false' to 'true'
 * Confirm change with 'hostnamectl'
 
+#### To Configure IP Address with Netplan:
+* Change to the netplan directory: 'cd /etc/netplan'
+* If not found create a new netplan config file named 01-netcfg.yaml
+* Edit settings netcfg file
+* Restart Networking: 'sudo netplan apply'
+* If networking fails to function properly, use the command: 'sudo netplan --debug apply'
+
+
 ***
 
 # Resources
