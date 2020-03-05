@@ -14,6 +14,7 @@
 * 'adduser jack'
 * Add user to the sudo group: 'usermod -aG sudo jack'
 
+
 #### To Set New Hostname in ubuntu:
 * 'sudo hostnamectl set-hostname 'controller-jack' '
 * Edit the file '/etc/hosts' and change 'ubuntu' to 'controller-jack'
@@ -29,7 +30,7 @@
 * Restart Networking: 'sudo netplan apply'
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 
-#
+
 ***
 
 # Resources
