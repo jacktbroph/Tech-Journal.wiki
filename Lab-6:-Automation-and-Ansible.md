@@ -15,7 +15,7 @@
 * Add user to the sudo group: 'usermod -aG sudo jack'
 
 #### To Set New Hostname in ubuntu:
-* 'sudo hostnamectl set-hostname controller-jack'
+* 'sudo hostnamectl set-hostname 'controller-jack' '
 * Edit the file '/etc/hosts' and change 'ubuntu' to 'controller-jack'
 * Check for the cloud-init package: 'ls -l /etc/cloud/cloud.cfg' (it should be installed by default)
 * Open the cloud.cfg file: 'sudo nano /etc/cloud/cloud.cfg'
