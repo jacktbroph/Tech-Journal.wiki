@@ -14,7 +14,7 @@
 * 'adduser jack'
 * Add user to the sudo group: 'usermod -aG sudo jack'
 
-=
+
 
 ***
 
