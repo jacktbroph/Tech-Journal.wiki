@@ -31,6 +31,7 @@
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 
 #### Create and Copy RSA keys on controller:
+* Allow deployer permission to write to file: sudo chown deployer /home/deployer/.ssh
 * 'sudo ssh-keygen'
 * Save to file: '/home/deployer/.ssh/id_rsa'
 * Copy Public Key to ansible VM's: 'sudo ssh-copy-id
