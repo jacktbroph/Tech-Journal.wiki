@@ -31,9 +31,9 @@
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 
 #### Create and Copy RSA keys on controller:
-* 'mkdir ~./ssh'
-* 'chmod 700 ~/.ssh'
-* 'ssh-keygen -t rsa'
+* 'sudo ssh-keygen'
+* Save to '/home/deployer/.ssh/id_rsa'
+
 
 ***
 
