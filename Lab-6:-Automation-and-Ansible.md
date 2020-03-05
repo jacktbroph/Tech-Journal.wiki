@@ -32,7 +32,8 @@
 
 #### Create and Copy RSA keys on controller:
 * 'sudo ssh-keygen'
-* Save to '/home/deployer/.ssh/id_rsa'
+* Save to file: '/home/deployer/.ssh/id_rsa'
+* Copy Public Key to ansible VM's: 'sudo ssh-copy-id
 
 
 ***
