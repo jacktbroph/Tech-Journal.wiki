@@ -5,7 +5,9 @@
 
 # Lab Notes
 * Set the Controller, ansible 1, and ansible 2 VM's to the LAN Interface
-* 
+* Controller IP: '10.0.5.90'
+* Ansible 1 IP: '10.0.5.91'
+* Ansible 2 IP: '10.0.5.92'
 
 
 ***
