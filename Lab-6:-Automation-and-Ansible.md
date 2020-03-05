@@ -30,6 +30,10 @@
 * Restart Networking: 'sudo netplan apply'
 * If networking fails to function properly, use the command: 'sudo netplan --debug apply'
 
+#### Create and Copy RSA keys on controller:
+* 'mkdir ~./ssh'
+* 'chmod 700 ~/.ssh'
+*
 
 ***
 
