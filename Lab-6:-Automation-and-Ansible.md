@@ -43,7 +43,8 @@
 * 'sudo pip install wheel pywinrm pywinrm[kerberos]'
 
 #### Prepare mgmt01 for ansible: 
-* 'wget https://raw.githubusercontent.com/ansible/ansible/develexamples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1'
+* 'wget https://raw.githubusercontent.com/ansible/ansible/
+develexamples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1'
 
 
 
