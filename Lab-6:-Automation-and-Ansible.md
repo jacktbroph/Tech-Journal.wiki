@@ -48,7 +48,6 @@
 # Resources
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1804
-* 
 ***
 
 # Terms for the Week
