@@ -42,6 +42,10 @@
 * 'sudo apt-get install python-pip python-setuptools -y'
 * 'sudo pip install wheel pywinrm pywinrm[kerberos]'
 
+#### Prepare mgmt01 for ansible: 
+* 'wget https://raw.githubusercontent.com/ansible/ansible/develexamples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1'
+
+
 
 ***
 
@@ -49,6 +53,7 @@
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1804
 ***
+
 
 # Terms for the Week
 * [[Ansible]]
