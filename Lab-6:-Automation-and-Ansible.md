@@ -35,14 +35,23 @@
 * Generate Keypair:'ssh-keygen'
 * Copy Public Key to ansible VM's: 'sudo ssh-copy-id deployer@ansible1/2-jack'
 
+#### Installing Ansible:
+* 'sudo apt-add-repository ppa:ansible/ansible'
+* 'sudo apt-get update'
+* 'sudo apt-get install sshpass ansible -y'
+* 'sudo apt-get install python-pip python-setuptools -y'
+* 'sudo pip install wheel pywinrm pywinrm[kerberos]'
+
+
 ***
 
 # Resources
 * https://www.techrepublic.com/article/how-to-configure-a-static-ip-address-in-ubuntu-server-18-04/
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1804
-
+* 
 ***
 
 # Terms for the Week
 * [[Ansible]]
 * [[Webmin]]
+* [[Chocolatey]]
