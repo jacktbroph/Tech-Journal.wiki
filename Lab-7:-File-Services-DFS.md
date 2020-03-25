@@ -5,8 +5,8 @@
 
 # Lab Notes
 
-#### Configure Settings with SConfig:
-* 
+* SET YOU DFS VMS TO LAN INTERFACE!!!!!
+
 
 
 
