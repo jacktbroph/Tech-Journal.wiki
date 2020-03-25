@@ -16,8 +16,9 @@ In this lab we will be configuring 2 new VM's (dfs1 and dfs2).
 * SET DFS VMS TO LAN INTERFACE!!!!!
 * Install the File Server Role on dfs1 and dfs2 via Server Manager
 * Create a new share on dfs1 and dfs2: 'Computer Management > Shared Folders > Shares > Add New Share'
-* Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01. 'MGMT > Add Roles and Features > Features > Remote Server Administration Tools > Role Administration Tools > File Service Tools > DFS Management Tools
-* Add the server roles DFS Namespace and DFS Replication for file and storage services on MGMT01. 'MGMT > Add Roles and Features > Server Roles
+* Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01. 'MGMT > Add Roles and Features > Features > Remote Server Administration Tools > Role Administration Tools > File Service Tools > DFS Management Tools'
+* Add the server roles DFS Namespace and DFS Replication for file and storage services on MGMT01. 'MGMT > Add Roles and Features > Server Roles > File and Storage Services > File and ISCSI Services > DFS Namespace and DFS Replication'
+*
 
 
 ***
