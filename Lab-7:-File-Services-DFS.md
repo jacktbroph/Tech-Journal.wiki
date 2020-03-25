@@ -5,7 +5,8 @@
 
 # Lab Notes
 
-
+#### Configure Settings with SConfig:
+* 
 
 
 
