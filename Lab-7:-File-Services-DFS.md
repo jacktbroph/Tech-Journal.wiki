@@ -5,7 +5,7 @@
 
 # Lab Notes
 
-* SET YOU DFS VMS TO LAN INTERFACE!!!!!
+* SET DFS VMS TO LAN INTERFACE!!!!!
 
 
 
