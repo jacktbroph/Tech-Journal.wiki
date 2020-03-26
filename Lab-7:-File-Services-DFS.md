@@ -1,5 +1,5 @@
 # Lab Description
-In this lab we will be configuring 2 new VM's (dfs1 and dfs2). 
+In this lab we will be configuring 2 new VM's (dfs1 and dfs2). We will add them to our server manager and add roles to them as well as mgmt. We will then create nameshares for the new VM's and run a series of tests with them.
 
 
 ***
@@ -21,11 +21,9 @@ In this lab we will be configuring 2 new VM's (dfs1 and dfs2).
 * Add the DFS Replication Role to DFS1 and DFS2
 
 
-
-***
-
-# Resources
-
 ***
 
 # Terms of the Week
+* [[DFS]]
+* [[DFS Namespace]]
+* [[
