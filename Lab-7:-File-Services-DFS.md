@@ -26,4 +26,3 @@ In this lab we will be configuring 2 new VM's (dfs1 and dfs2). We will add them 
 # Terms of the Week
 * [[DFS]]
 * [[DFS Namespace]]
-* [[
