@@ -1,6 +1,6 @@
 # DFS Namespace
 
-* A DFS Namespace is a Windows Server role which allows you to group together shared 
+* A DFS Namespace is a Windows Server role which allows you to group together shared folders from separate servers onto a single namespace.
 
 ***
 
