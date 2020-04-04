@@ -18,10 +18,10 @@ Jack Brophy and Kabien Gardner
 
 ## Machine Configurations
 * Renamed hostnames and established internet connection for SRV01 with IP x.x.5.10/24, password made
-* CENT01 → x.x.x.20/24, hostname change, user “bob” created and elevated to sudo
+* CENT01 → `x.x.x.20/24`, hostname change, user “bob” created and elevated to sudo
 * NFS01 network configuration
   * Privileged user “bob” created
-  * IP:	10.0.5.5/24
+  * IP:	`10.0.5.5/24`
   * `sudo nano /etc/netplan/01-netcfg.yamls` → Create new netconfig.yaml file
   ![image](https://user-images.githubusercontent.com/60489734/78414434-f8c96780-75e9-11ea-83ba-b0ca13a9309b.png)
   * REMEMBER: use spaces in the YAML config file, not tabs
