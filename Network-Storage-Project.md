@@ -47,9 +47,6 @@
 
 
 ## Installing NFS (Ubuntu server)
-* Resources:
-  * https://help.ubuntu.com/community/SettingUpNFSHowTo
-  * https://www.tecmint.com/how-to-setup-nfs-server-in-linux/
 * Make sure you are logged into named user
 * `apt-get install nfs-kernel-server -y` → install NFS server
 * `Dpkg -l | grep nfs-kernel-server` → check to make sure server got installed
@@ -68,7 +65,9 @@
 ![image](https://user-images.githubusercontent.com/60489734/78415536-5f518400-75f0-11ea-96ee-81020b09e3fb.png)
 * `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
 * `sudo service nfs-kernel-server restart` → restart nfs server
-
+* Resources:
+  * https://help.ubuntu.com/community/SettingUpNFSHowTo
+  * https://www.tecmint.com/how-to-setup-nfs-server-in-linux/
 
 
 ## Install NFS Client (CENT01)
@@ -87,9 +86,7 @@
 
 
 ## Install NFS Client (SRV01)
-* Resources:
-  * https://www.serverlab.ca/tutorials/windows/storage-file-systems/connect-windows-server-2012-r2-nfs-shares/
-  * https://computingforgeeks.com/install-and-configure-nfs-client-on-windows-10-server-2019/
+
 * On the Server Manager, go to Manage > Add Roles and Features > default/next through, picking relevant server > Features
   * Under Features, check box for “Client for NFS”
   * default/next through to install
@@ -98,7 +95,9 @@
 ![image](https://user-images.githubusercontent.com/60489734/78416604-ddfdef80-75f7-11ea-829f-78451199a7de.png)
 ![image](https://user-images.githubusercontent.com/60489734/78416637-1ef60400-75f8-11ea-8166-e506a4caf954.png)
 ![image](https://user-images.githubusercontent.com/60489734/78416607-e3f3d080-75f7-11ea-9420-70677403995f.png)
-
+* Resources:
+  * https://www.serverlab.ca/tutorials/windows/storage-file-systems/connect-windows-server-2012-r2-nfs-shares/
+  * https://computingforgeeks.com/install-and-configure-nfs-client-on-windows-10-server-2019/
 
 
 
