@@ -93,3 +93,14 @@ Group 1.8
 * `sudo nano /etc/fstab`
   * Add the following line to the file to enable directory mounting on reboot
   ![image](https://user-images.githubusercontent.com/60489734/78415239-84dd8e00-75ee-11ea-858a-386840c8a7af.png)
+
+
+## Install NFS Client (SRV01)
+*
+
+***
+
+## Troubleshooting
+* MAKE SURE YOUR INTERFACES ARE SET CORRECTLY!!!
+* Make sure to set up networking on all machines
+* Let the pings through (windows systems)
