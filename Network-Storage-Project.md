@@ -1,5 +1,6 @@
-# Lab Documentation
 Jack Brophy and Kabien Gardner
+
+# Lab Documentation
 
 ## IP Addresses
 * FW01:
