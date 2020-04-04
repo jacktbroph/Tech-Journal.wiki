@@ -5,7 +5,6 @@
   * WAN IP: 10.0.17.2/24
   * WAN Upstream: 10.0.17.2
   * LAN IP: 10.0.5.2/24
-* WKS01 IP: 10.0.5.15
 * SRV01 IP: 10.0.5.10
 * CENT01 IP: 10.0.5.20
 * NFS01: 10.0.5.5
@@ -15,7 +14,6 @@
 
 ## Machine Configurations
 * Renamed hostnames and established internet connection for SRV01 with IP x.x.5.10/24, password made
-* WKS01 → x.x.x.15/24, hostname change, password made
 * CENT01 → x.x.x.20/24, hostname change, user “bob” created and elevated to sudo
 * NFS01 network configuration
   * Privileged user “bob” created
@@ -33,7 +31,7 @@
 
 
 
-## Firewall setup pfSense (WKS01)
+## Firewall setup pfSense (SRV01)
 * Go to 10.0.5.2/ on a browser
 * Skip step 2 of wizard
 * Hostname: FW01
