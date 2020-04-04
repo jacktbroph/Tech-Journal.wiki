@@ -68,7 +68,7 @@ Jack Brophy and Kabien Gardner
 * `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
 * `sudo service nfs-kernel-server restart` → restart nfs server
 
-#### Resources
+##### Resources
   * https://help.ubuntu.com/community/SettingUpNFSHowTo
   * https://www.tecmint.com/how-to-setup-nfs-server-in-linux/
 
@@ -99,7 +99,7 @@ Jack Brophy and Kabien Gardner
 ![image](https://user-images.githubusercontent.com/60489734/78416637-1ef60400-75f8-11ea-8166-e506a4caf954.png)
 ![image](https://user-images.githubusercontent.com/60489734/78416607-e3f3d080-75f7-11ea-9420-70677403995f.png)
 
-#### Resources:
+##### Resources:
   * https://www.serverlab.ca/tutorials/windows/storage-file-systems/connect-windows-server-2012-r2-nfs-shares/
   * https://computingforgeeks.com/install-and-configure-nfs-client-on-windows-10-server-2019/
 
