@@ -20,4 +20,14 @@ Group 1.8
 
 ***
 
+## Machine Configurations
+* Renamed hostnames and established internet connection for SRV01 with IP x.x.5.10/24, password made
+* WKS01 → x.x.x.15/24, hostname change, password made
+* CENT01 → x.x.x.20/24, hostname change, user “bob” created and elevated to sudo
+* NFS01 network configuration
+  * Privileged user “bob” created
+  * IP:	10.0.5.5/24
+  * Sudo nano /etc/netplan/01-netcfg.yaml → Create new netconfig.yaml file
+  * 
+
 
