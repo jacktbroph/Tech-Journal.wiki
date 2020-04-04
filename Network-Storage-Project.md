@@ -67,7 +67,8 @@
 * `sudo apt -get install nfs-common -y`
 * `sudo apt-get install rpcbind nfs-kernel-server -y`
 * `sudo nano /etc/exports`
-![image](https://user-images.githubusercontent.com/60489734/78415012-151ad380-75ed-11ea-9c68-0846ee9bfa0b.png)
+![image](https://user-images.githubusercontent.com/60489734/78415474-f8cc6600-75ef-11ea-8716-716c3e75ed9c.png)
+
 * `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
 * `sudo service nfs-kernel-server restart` → restart nfs server
 
