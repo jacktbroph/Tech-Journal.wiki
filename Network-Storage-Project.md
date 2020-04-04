@@ -111,4 +111,4 @@
 * Export the full path on the NFS server in /etc/exports, not just the directory
   * YES: /home/user/shares
   * NO:	 /shares
-
+* Remount your shares drive if there's a "State File Handle"
