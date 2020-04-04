@@ -9,7 +9,7 @@ Jack Brophy and Kabien Gardner
   * LAN IP: 10.0.5.2/24
 * SRV01 IP: 10.0.5.10
 * CENT01 IP: 10.0.5.20
-* NFS01: 10.0.5.5
+* NFS01 IP: 10.0.5.5
 * Default Gateway: 10.0.5.2
 * DNS Server: 10.0.5.2
 
