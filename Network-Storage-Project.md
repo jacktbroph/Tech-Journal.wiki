@@ -78,4 +78,18 @@ Group 1.8
 * `sudo apt-get install rpcbind nfs-kernel-server -y`
 * `sudo nano /etc/exports`
 ![image](https://user-images.githubusercontent.com/60489734/78415012-151ad380-75ed-11ea-9c68-0846ee9bfa0b.png)
+* `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
+* `sudo service nfs-kernel-server restart` → restart nfs server
+
+***
+
+## Install NFS Client (CENT01)
+* `sudo yum install nfs-utils nfs-utils-lib -y` → Install relevant nfs packages
+* `sudo systemctl start nfs` → start the nfs service
+* `sudo chkconfig --level 35 nfs on` → create symlink
+* `showmount -e 10.0.5.5` → show available mounted directories on server
+* `mkdir shares` → make directory beforehand (with the same name) to be shared into
+* `sudo mount -t nfs4 10.0.5.5:/ /home/bob/shares` → mount network shared drive to local drive
+* `Mount | grep nfs` → verify the drive was mounted
+
 
