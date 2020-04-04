@@ -105,7 +105,15 @@ Jack Brophy and Kabien Gardner
   * https://www.serverlab.ca/tutorials/windows/storage-file-systems/connect-windows-server-2012-r2-nfs-shares/
   * https://computingforgeeks.com/install-and-configure-nfs-client-on-windows-10-server-2019/
 
-
+***
+## Testing Procedure
+* Write a file to `NFS01:/home/bob/shares`
+* Show the file on CENT01 and SRV01
+* Disconnect CENT01
+* Write another file to the /shares
+* Show the file on SRV01
+* Reconnect CENT01
+* Show that the file arrived on CENT01
 
 ***
 
