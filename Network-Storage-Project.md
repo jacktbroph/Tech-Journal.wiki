@@ -56,7 +56,7 @@
 * `mkdir shares` → have directory to share 
 * `mkdir -p export/shares` → export filesystem
 * `mount --bind /home/bob/shares /export/shares` → mount directory to export directory
-* `Sudo nano /etc/fstab`
+* `sudo nano /etc/fstab`
   * `/home/bob/shares  /export/shares	none	bind  	0    0` → add to this file
 * `sudo nano /etc/idmapd.conf`
   * NOTE: Make sure this file is the same on both client and server sides
@@ -108,3 +108,7 @@
 * MAKE SURE YOUR INTERFACES ARE SET CORRECTLY!!!
 * Make sure to set up networking on all machines
 * Let the pings through (windows systems)
+* Export the full path on the NFS server in /etc/exports, not just the directory
+  * YES: /home/user/shares
+  * NO:	 /shares
+
