@@ -21,8 +21,6 @@ Group 1.8
 * DNS Server: [10.0.5.2]
 
 
-***
-
 ## Machine Configurations
 * Renamed hostnames and established internet connection for SRV01 with IP x.x.5.10/24, password made
 * WKS01 → x.x.x.15/24, hostname change, password made
@@ -41,7 +39,7 @@ Group 1.8
     * `sudo nano /etc/cloud/cloud.cfg` (change “preserve_hostname” from FALSE to TRUE)
     * Reboot
 
-***
+
 
 ## Firewall setup pfSense (WKS01)
 * Go to 10.0.5.2/ on a browser
@@ -56,7 +54,7 @@ Group 1.8
 * Change Admin password
 * Click ‘next’, reload, and finish (when reload is done)
 
-***
+
 
 ## Installing NFS (Ubuntu server)
 * Resources:
@@ -81,7 +79,7 @@ Group 1.8
 * `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
 * `sudo service nfs-kernel-server restart` → restart nfs server
 
-***
+
 
 ## Install NFS Client (CENT01)
 * `sudo yum install nfs-utils nfs-utils-lib -y` → Install relevant nfs packages
