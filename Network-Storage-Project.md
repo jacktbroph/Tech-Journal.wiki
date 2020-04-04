@@ -82,7 +82,8 @@
 ![image](https://user-images.githubusercontent.com/60489734/78415160-fbc65700-75ed-11ea-92bd-332377c570da.png)
 * `sudo nano /etc/fstab`
   * Add the following line to the file to enable directory mounting on reboot
-  
+  ![image](https://user-images.githubusercontent.com/60489734/78416499-1e10a280-75f7-11ea-913e-fe1d7a0ca2e3.png)
+
 
 
 ## Install NFS Client (SRV01)
