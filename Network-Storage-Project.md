@@ -68,7 +68,7 @@ Jack Brophy and Kabien Gardner
 * `sudo exportfs -ra` → refreshing exports file (run command every time exports file is modified)
 * `sudo service nfs-kernel-server restart` → restart nfs server
 
-##### Resources
+##### Resources:
   * https://help.ubuntu.com/community/SettingUpNFSHowTo
   * https://www.tecmint.com/how-to-setup-nfs-server-in-linux/
 
