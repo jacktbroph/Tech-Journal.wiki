@@ -66,8 +66,12 @@ Group 1.8
 * `mkdir -p export/shares` → export filesystem
 * `mount --bind /home/bob/shares /export/shares` → mount directory to export directory
 * `Sudo nano /etc/fstab`
-
-
-
-
+  * `/home/bob/shares  /export/shares	none	bind  	0    0` → add to this file
+* `sudo nano /etc/idmapd.conf`
+  * NOTE: Make sure this file is the same on both client and server sides
+  * Nobody-User = nobody → make sure this is in the file under [Mapping]
+  * Nobody-Group = nogroup → make sure this is in the file under [Mapping]
+* `sudo apt -get install nfs-common -y`
+* Sudo apt-get install rpcbind nfs-kernel-server -y
+* Sudo nano /etc/exports
 
