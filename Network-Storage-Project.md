@@ -29,6 +29,16 @@ Group 1.8
   * IP:	10.0.5.5/24
   * Sudo nano /etc/netplan/01-netcfg.yaml → Create new netconfig.yaml file
   ![image](https://user-images.githubusercontent.com/60489734/78414434-f8c96780-75e9-11ea-83ba-b0ca13a9309b.png)
-  
+  * REMEMBER: use spaces in the YAML config file, not tabs
+  * Sudo netplan apply → applies netconfig settings 
+  * Test with pings to internet and other servers on network
+  * Set hostname:
+    * Sudo hostnamectl set-hostname NFS01
+    * Sudo nano /etc/hosts (change “ubuntu” to NFS01)
+    * Sudo nano /etc/cloud/cloud.cfg (change “preserve_hostname” from FALSE to TRUE)
+    * Reboot
+
+
+
 
 
