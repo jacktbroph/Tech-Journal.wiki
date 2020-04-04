@@ -28,6 +28,6 @@ Group 1.8
   * Privileged user “bob” created
   * IP:	10.0.5.5/24
   * Sudo nano /etc/netplan/01-netcfg.yaml → Create new netconfig.yaml file
-  * [[/Pictures/School Snips/netcfg.PNG]]
+  
 
 
