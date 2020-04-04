@@ -90,5 +90,6 @@ Group 1.8
 * `sudo mount -t nfs4 10.0.5.5:/ /home/bob/shares` → mount network shared drive to local drive
 * `Mount | grep nfs` → verify the drive was mounted
 ![image](https://user-images.githubusercontent.com/60489734/78415160-fbc65700-75ed-11ea-92bd-332377c570da.png)
-
-
+* `sudo nano /etc/fstab`
+  * Add the following line to the file to enable directory mounting on reboot
+  
