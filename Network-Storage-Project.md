@@ -116,3 +116,6 @@ Jack Brophy and Kabien Gardner
   * NO:	 /shares
 * Remount your shares drive if there's a "State File Handle"
 * `add-port=2049/tcp`
+
+## Link to google doc documentation
+* https://docs.google.com/presentation/d/1iKzbQvvUvgWxcw2Qx4fbNHeFFPakiVL9kl1J6vR23eY/edit?usp=sharing
