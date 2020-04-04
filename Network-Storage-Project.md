@@ -87,7 +87,16 @@
 
 
 ## Install NFS Client (SRV01)
-*
+* Resources:
+  * https://www.serverlab.ca/tutorials/windows/storage-file-systems/connect-windows-server-2012-r2-nfs-shares/
+  * https://computingforgeeks.com/install-and-configure-nfs-client-on-windows-10-server-2019/
+* On the Server Manager, go to Manage > Add Roles and Features > default/next through, picking relevant server > Features
+  * Under Features, check box for “Client for NFS”
+  * default/next through to install
+* Open up Powershell
+  * Mount.exe 10.0.5.5:/home/bob/shares W:\ → mounts the network drive to a new (arbitrary) drive letter 
+
+
 
 ***
 
