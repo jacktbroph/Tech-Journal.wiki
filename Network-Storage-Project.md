@@ -107,13 +107,13 @@ Jack Brophy and Kabien Gardner
 
 ***
 ## Testing Procedure
-* Write a file to `NFS01:/home/bob/shares`
-* Show the file on CENT01 and SRV01
-* Disconnect CENT01
-* Write another file to the /shares
-* Show the file on SRV01
-* Reconnect CENT01
-* Show that the file arrived on CENT01
+1) Write a file to `NFS01:/home/bob/shares`
+2) Show the file on CENT01 and SRV01
+3) Disconnect CENT01
+4) Write another file to the /shares
+5) Show the file on SRV01
+6) Reconnect CENT01
+7) Show that the file arrived on CENT01
 
 ***
 
