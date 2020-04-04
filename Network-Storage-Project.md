@@ -49,7 +49,7 @@
 ## Installing NFS (Ubuntu server)
 * Make sure you are logged into named user
 * `apt-get install nfs-kernel-server -y` → install NFS server
-* `Dpkg -l | grep nfs-kernel-server` → check to make sure server got installed
+* `dpkg -l | grep nfs-kernel-server` → check to make sure server got installed
 * `mkdir shares` → have directory to share 
 * `mkdir -p export/shares` → export filesystem
 * `mount --bind /home/bob/shares /export/shares` → mount directory to export directory
