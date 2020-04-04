@@ -115,3 +115,4 @@ Jack Brophy and Kabien Gardner
   * YES: /home/user/shares
   * NO:	 /shares
 * Remount your shares drive if there's a "State File Handle"
+* `add-port+2049/tcp`
