@@ -75,6 +75,6 @@ Group 1.8
   * Nobody-User = nobody → make sure this is in the file under [Mapping]
   * Nobody-Group = nogroup → make sure this is in the file under [Mapping]
 * `sudo apt -get install nfs-common -y`
-* Sudo apt-get install rpcbind nfs-kernel-server -y
-* Sudo nano /etc/exports
+* 'sudo apt-get install rpcbind nfs-kernel-server -y`
+* `sudo nano /etc/exports`
 
