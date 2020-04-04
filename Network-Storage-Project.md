@@ -95,6 +95,10 @@
   * default/next through to install
 * Open up Powershell
   * Mount.exe 10.0.5.5:/home/bob/shares W:\ → mounts the network drive to a new (arbitrary) drive letter 
+![image](https://user-images.githubusercontent.com/60489734/78416604-ddfdef80-75f7-11ea-829f-78451199a7de.png)
+![image](https://user-images.githubusercontent.com/60489734/78416637-1ef60400-75f8-11ea-8166-e506a4caf954.png)
+![image](https://user-images.githubusercontent.com/60489734/78416607-e3f3d080-75f7-11ea-9420-70677403995f.png)
+
 
 
 
