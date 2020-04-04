@@ -38,6 +38,21 @@ Group 1.8
     * Sudo nano /etc/cloud/cloud.cfg (change “preserve_hostname” from FALSE to TRUE)
     * Reboot
 
+***
+
+## Firewall setup pfSense (WKS01)
+* Go to 10.0.5.2/ on a browser
+* Skip step 2 of wizard
+* Hostname: FW01
+* Primary DNS Server 10.0.5.2
+* 2nd DNS: 8.8.8.8
+* Uncheck ‘Override DNS’
+* Skip to step 4
+* Uncheck RFC1918 Block
+* Skip to step 6
+* Change Admin password
+* Click ‘next’, reload, and finish (when reload is done)
+
 
 
 
