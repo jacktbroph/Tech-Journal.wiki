@@ -10,7 +10,6 @@
   * Set Default Gateway: `172.16.1.2`
 * Set DNS Servers: 
   * Primary: `172.16.1.2`
-  * Secondary: `8.8.8.8`
 * Set computer name to “DC1”
 * Reboot
 
