@@ -27,5 +27,5 @@
 * `sudo hostnamectl set-hostname DOCKER1`
 * `sudo nano /etc/hosts` (change “ubuntu” to DOCKER1)
 * `sudo nano /etc/cloud/cloud.cfg` (change “preserve_hostname” from FALSE to TRUE)
-Reboot
+* Reboot
 
