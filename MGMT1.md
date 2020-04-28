@@ -81,6 +81,7 @@
 * Click next on Paths page
 * Review settings to make sure they are correct and then click next
 * Wait for prerequisite check and install once finished (This may take 5-10 minutes)
+* Set secondary DNS to for MGMT and other domain-joined machines to DC2's IP address: `172.16.1.13`
 
 ***
 
