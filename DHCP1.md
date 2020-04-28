@@ -15,7 +15,7 @@
 
 * Open nmtui menu → `sudo nmtui`
 * Set IP config to manual
-* Set IP Address: `172.16.1.11/24`
+* Set IP Address: `172.16.1.10/24`
 * Set Gateway: `172.16.1.2`
 * Set DNS servers
   * Primary: `172.16.1.12`
