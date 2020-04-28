@@ -20,6 +20,6 @@
 
 * Open Powershell
 * Install AD → `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
-* Create a new Forest → `Install-ADDSForest -DomainName bob.local
+* Create a new Forest → `Install-ADDSForest -DomainName bob.local`
 * Create a password
 * Join W1 and W2 to domain (instructions on W1 and W2’s documentation pages)
