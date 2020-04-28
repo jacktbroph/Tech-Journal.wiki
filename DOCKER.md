@@ -6,6 +6,7 @@
 
 * `sudo i` → elevate to root
 * `adduser bob` → add new user bob
+* `passwd bob PASSWORD` → set password for bob
 * `usermod -aG sudo bob` → elevate bob to sudo
 
 ***
@@ -15,4 +16,16 @@
 * `sudo nano /etc/netplan/01-netcfg.yamls` → Create new netconfig.yaml file
 ![image](https://user-images.githubusercontent.com/60489734/80520382-589bff80-8957-11ea-9663-c0e5382a184c.png)
 
-* 
+* REMEMBER: use spaces in the YAML config file, not tabs
+* `sudo netplan apply` → applies netconfig settings
+* Test with pings to internet and other servers on network
+
+***
+
+## Set Hostname
+
+* `sudo hostnamectl set-hostname DOCKER1`
+* `sudo nano /etc/hosts` (change “ubuntu” to DOCKER1)
+* `sudo nano /etc/cloud/cloud.cfg` (change “preserve_hostname” from FALSE to TRUE)
+Reboot
+
