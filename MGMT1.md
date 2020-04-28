@@ -29,3 +29,29 @@
 
 ***
 
+## Join to AD Domain (After ADDS has been configured on DC1)
+
+* Open Powershell as Administrator
+* Set change preferred DNS IP to DC1’s IP via command line → `netsh interface ip add dns “Ethernet0 2” 172.16.1.12`
+* Type command to add computer to domain → `add-computer –domainname bob.local -Credential bob\administrator -restart -force`
+* After restart log back in as bob\administrator
+
+***
+
+## Configure ADDS on MGMT1
+
+* In server manager go to Manage → Add Roles and Features → Server Selection: MGMT1 → Features: add ‘Remote Server Administration Tools’ → Role Administration Tools: make sure that ‘ADDS and AD LDS Tools’, ‘DHCP Server Tools’, ‘DNS Server Tools’, and ‘File Services Tools’ are checked → Install
+* On the ‘All Servers’ tab add DC1
+* Through the same process add ADDS tools to DC1
+
+***
+
+## Create Domain Users
+
+* On Server Manager go to Tools → Active Directory Users and Computers
+* Under bob.local → Users: create the following users:
+  * bob.bobinson
+  * bob.bobinson-adm
+* Add bob.bobinson-adm to the Domain Admins group
+
+
