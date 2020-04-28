@@ -49,9 +49,43 @@
 ## Create Domain Users
 
 * On Server Manager go to Tools → Active Directory Users and Computers
-* Under bob.local → Users: create the following users:
+* Under bob.local → Users: create the following users
   * bob.bobinson
   * bob.bobinson-adm
 * Add bob.bobinson-adm to the Domain Admins group
 
+***
 
+## DNS and A/PTR Records
+
+* On the ‘DNS’ tab go to DC1 and click DNS Manager
+* Add an A and PTR record for FW1
+* Add PTR records for DC1, MGMT1, W1, and W2
+* On MGMT log out and log back in using bob.bobinson-adm@bob.local
+
+***
+
+## Redundant ADDS (once DC2 is joined to domain)
+
+* On server manager add DC2 to the manager
+* Install the ADDS roles and features on DC1: Add Roles and Features → Server Selection: DC2 → Features → Remote Server Administration Tools → Role Administration Tools → AD DS and AD LDS Tools → check ‘ADDS Tools’ → Install
+* In the notifications tab there should be a Post Deployment Configuration. Click on Promote this server to a domain controller
+* Make sure ‘Add a domain controller to an existing domain’ is checked and the domain selected is bob.local
+* Hit select and enter credentials for bob.local
+* Select bob.local
+* Click next
+* Under capabilities make sure ‘DNS’ and ‘GC’ are checked
+* Create a DSRM password
+* Click next on DNS Options
+* Click next on Additional Options
+* Click next on Paths page
+* Review settings to make sure they are correct and then click next
+* Wait for prerequisite check and install once finished (This may take 5-10 minutes)
+
+***
+
+## Resources
+
+* http://www.practicallynetworked.com/networking/manage_windows_network_settings_with_netsh.htm → How to set network config using cmd
+* https://pureinfotech.com/change-pc-name-windows-10/ → How to change hostname using cmd
+* https://www.petri.com/add-computer-to-domain-powershell/ → How to join domain via powershell
