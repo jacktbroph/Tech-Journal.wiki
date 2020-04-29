@@ -13,7 +13,7 @@
 
 ## Configure Networking Using netplan
 
-* `sudo nano /etc/netplan/01-netcfg.yamls` → Create new netconfig.yaml file
+* `sudo nano /etc/netplan/01-netcfg.yaml` → Create new netconfig.yaml file
 ![image](https://user-images.githubusercontent.com/60489734/80636194-09270380-8a2b-11ea-80bb-0d0a23020855.png)
 
 
