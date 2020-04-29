@@ -14,7 +14,7 @@
 ## Configure Networking Using netplan
 
 * `sudo nano /etc/netplan/01-netcfg.yamls` → Create new netconfig.yaml file
-![image](https://user-images.githubusercontent.com/60489734/80520382-589bff80-8957-11ea-9663-c0e5382a184c.png)
+
 
 * REMEMBER: use spaces in the YAML config file, not tabs
 * `sudo netplan apply` → applies netconfig settings
@@ -33,5 +33,8 @@
 
 ### ADDS
 
-* After domain controllers 
+* After domain controllers are configured
+  * Change primary DNS address: `172.16.1.12`
+  * Change secondary DNS Address `172.16.1.13`
+
 
