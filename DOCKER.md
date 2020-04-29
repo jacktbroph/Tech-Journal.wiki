@@ -29,3 +29,9 @@
 * `sudo nano /etc/cloud/cloud.cfg` (change “preserve_hostname” from FALSE to TRUE)
 * Reboot
 
+***
+
+### ADDS
+
+* After domain controllers 
+
