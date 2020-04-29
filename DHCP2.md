@@ -22,3 +22,23 @@
   * Secondary: `8.8.8.8`
 * Change system hostname to "DHCP2"
 * Reboot
+
+***
+
+## Join to Domain
+
+* Install Packages: `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
+
+* Open nmtui `nmtui`
+* Change DNS Addresses to:
+  * Primary: `172.16.1.12`
+  * Secondary: `172.16.1.13`
+* Change the Search Domain to bob.local
+* Join the realm: `sudo realm join bob.local`
+* Enter password
+* To test for success: `realm list`
+
+***
+
+## Resources:
+* https://www.linuxtechi.com/integrate-rhel7-centos7-windows-active-directory/ → join to domain 
