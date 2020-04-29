@@ -14,3 +14,11 @@
   * Secondary: `172.16.1.13`
 * Set computer name to “DFS1”
 * Reboot
+
+*** 
+
+## Joining to Domain
+
+* Run Powershell
+* Add computer to domain: `add-computer –domainname bob.local -Credential bob\administrator -restart -force`
+* After restart, log back in as bob\administrator
