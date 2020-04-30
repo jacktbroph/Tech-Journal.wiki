@@ -40,5 +40,20 @@
 
 ***
 
+## Setting up DHCP service
+
+* Elevate to superuser with `sudo -i`
+  * Enter password
+* Install DHCP services with `yum install dhcp -y`
+* Edit /etc/dhcp/dhcpd.conf
+
+![image](https://user-images.githubusercontent.com/60084086/80745751-c3cc0a00-8aee-11ea-86b0-ed63644e1652.png)
+* start and enable DHCP services with `systemctl start dhcpd` and `systemctl enable dhcpd`
+* Allow dhcp through the firewall and reload with `firewall-cmd --add-service=dhcp --permanent` and `firewall-cmd`
+* Exit sudo mode with `exit`
+
+***
+
 ## Resources:
 * https://www.linuxtechi.com/integrate-rhel7-centos7-windows-active-directory/ → join to domain 
+* https://www.tecmint.com/install-dhcp-server-in-centos-rhel-fedora/ → DHCP
