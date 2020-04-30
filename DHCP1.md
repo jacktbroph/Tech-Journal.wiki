@@ -48,9 +48,12 @@
 * Edit /etc/dhcp/dhcpd.conf
 
 ![image](https://user-images.githubusercontent.com/60084086/80745286-0fca7f00-8aee-11ea-8381-0ad5ae02a739.png)
-
+* start and enable DHCP services with `systemctl start dhcpd` and `systemctl enable dhcpd`
+* Allow dhcp through the firewall and reload with `firewall-cmd --add-service=dhcp --permanent` and `firewall-cmd`
+* Exit sudo mode with `exit`
 
 ***
 
 ## Resources:
 * https://www.linuxtechi.com/integrate-rhel7-centos7-windows-active-directory/ → join to domain 
+* https://www.tecmint.com/install-dhcp-server-in-centos-rhel-fedora/ → DHCP 
