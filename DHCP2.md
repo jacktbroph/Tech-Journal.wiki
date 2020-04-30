@@ -48,7 +48,7 @@
 * Edit /etc/dhcp/dhcpd.conf
 
 ![image](https://user-images.githubusercontent.com/60084086/80745751-c3cc0a00-8aee-11ea-86b0-ed63644e1652.png)
-* start and enable DHCP services with `systemctl start dhcpd` and `systemctl enable dhcpd`
+* Start and enable DHCP services with `systemctl start dhcpd` and `systemctl enable dhcpd`
 * Allow dhcp through the firewall and reload with `firewall-cmd --add-service=dhcp --permanent` and `firewall-cmd`
 * Exit sudo mode with `exit`
 
