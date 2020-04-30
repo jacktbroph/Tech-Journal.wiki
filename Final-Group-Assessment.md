@@ -1,3 +1,5 @@
+Group 1.6 (multiple sections): Jack Brophy and Kabien Gardner
+
 # Individual System Documentation
 
 * [[FW1]]
