@@ -46,6 +46,7 @@
   * Enter password
 * Install DHCP services with `yum install dhcp -y`
 * Edit /etc/dhcp/dhcpd.conf
+
 ![image](https://user-images.githubusercontent.com/60084086/80745286-0fca7f00-8aee-11ea-8381-0ad5ae02a739.png)
 
 
