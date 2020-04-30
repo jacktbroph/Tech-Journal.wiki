@@ -59,8 +59,7 @@
 ## DNS and A/PTR Records
 
 * On the ‘DNS’ tab go to DC1 and click DNS Manager
-* Add an A and PTR record for FW1
-* Add PTR records for DC1, MGMT1, W1, and W2
+* Add an A and PTR record for every machine on the network
 * On MGMT log out and log back in using bob.bobinson-adm@bob.local
 
 ***
