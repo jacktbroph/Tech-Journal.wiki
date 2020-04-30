@@ -84,8 +84,24 @@
 
 ***
 
+## Domain Group Policy Management
+
+* NOTE: Make sure the Group Policy Management tools are installed on the MGMT1 server, otherwise it won’t show up for DC1/2
+* Go to Server Manager → DC1 → AD Users and Computers
+* Right click the domain name and add a new Group called “Workstations” with a scope of domain.local
+  * Add W1 and W2 to Workstations group
+* Go back to Server Manager → highlight DC1 and click the Tools tab → Group Policy Management → Forest: bob.local → Domains → bob.local
+* Right click Group Policy Objects → go to New → name the GPO “Workstation RDP” 
+* Right click the new GPO and go to Edit
+* Follow the path Computer Configuration → Policies → Windows Settings → Security Settings → Windows Defender Advanced Firewall with Security →  Windows Defender Advanced Firewall with Security etc. 
+  * Under Inbound Rules, create a new Predefined rule for Remote Desktop and allow the connection, then save the rule
+  * Create another Predefined rule, this time for Network Discovery; create all the rules and allow the connection
+* Click the Workstation RDP policy → go to Security Filtering on the right → click Add → add the Workstations group to the policy
+* Refresh the GPO and run `gpupdate /force` on each machine
+
 ## Resources
 
 * http://www.practicallynetworked.com/networking/manage_windows_network_settings_with_netsh.htm → How to set network config using cmd
 * https://pureinfotech.com/change-pc-name-windows-10/ → How to change hostname using cmd
 * https://www.petri.com/add-computer-to-domain-powershell/ → How to join domain via powershell
+* https://docs.microsoft.com/en-us/windows-server/networking/branchcache/deploy/use-group-policy-to-configure-domain-member-client-computers → Group Policy Management
