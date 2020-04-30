@@ -27,7 +27,7 @@
 
 ## Join to Domain
 
-* Install Packages: `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
+* Install Packages: `sudo yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
 
 * Open nmtui `nmtui`
 * Change DNS Addresses to:
@@ -37,6 +37,17 @@
 * Join the realm: `sudo realm join bob.local`
 * Enter password
 * To test for success: `realm list`
+
+***
+
+## Setting up DHCP service
+
+* Elevate to superuser with `sudo -i`
+  * Enter password
+* Install DHCP services with `yum install dhcp -y`
+* Edit /etc/dhcp/dhcpd.conf
+![image](https://user-images.githubusercontent.com/60084086/80745286-0fca7f00-8aee-11ea-8381-0ad5ae02a739.png)
+
 
 ***
 
