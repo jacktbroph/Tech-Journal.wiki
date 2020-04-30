@@ -27,7 +27,7 @@
 
 ## Join to domain
 
-* Install Packages: `sudo yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
+* Install packages: `sudo yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
 * Open the nmtui interface with `sudo nmtui`
 * Change DNS Addresses to:
   * Primary: `172.16.1.12`
