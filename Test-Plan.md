@@ -10,3 +10,11 @@ Routing (Kabien Gardner) | To test this, I will ping all non-redundant machines,
 3 () | MGMT2 will use Ansible to run interactive commands against several managed Linux machines | Ansible should be able to run commands against the systems without trouble |
 4 () | Ansible will be used to deploy an application to the managed systems | The chosen application should show up on the systems managed by MGMT2 |
 5 (Kabien Gardner) | For this requirement, I will run commands to identify the current domain of the MGMT1, DC1/2, DFS1/2, DHCP1/2 and W1/2 computers | Results of the commands will show that all Windows machines and DHCP machines are joined to the domain | When queried, every Windows system reported out as being joined to the domain | This test was a success
+6 () | The created admins group account will be used to log into multiple Linux systems on the domain | If the AD group was created properly, the account will be able to login to any Linux machine |
+7 () | A wiki | The wiki should be able to be accessed from
+8 () | A remote desktop session will be established from W1 to W2 | The RDP session should connect and be usable |
+9 () | The managed systems will be checked for the new wallpaper applied via Group Policy | MGMT1 and W1/2 should have a new wallpaper when the Group Policy is applied |
+11 () | Ansible will install an apt package to managed systems | DOCKER files will show the apt package that was installed via Ansible |
+12 () | Ansible will install a yum package to managed systems | DHCP/UTIL files will show the yum package that was installed via Ansible |
+13 () | The created local Linux user account will login to a system on the network | The user created with Ansible should be able to login to any Linux system |
+14 () | The created local Windows user account will login to a system on the network | The user created with Ansible should be able to login to any Windows system |
