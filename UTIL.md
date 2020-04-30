@@ -22,3 +22,20 @@
   * Secondary: `8.8.8.8`
 * Change system hostname to "UTIL"
 * Reboot
+
+*** 
+
+## Join to domain
+
+* Install Packages: `sudo yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
+* Open the nmtui interface with `sudo nmtui`
+* Change DNS Addresses to:
+  * Primary: `172.16.1.12`
+  * Secondary: `172.16.1.13`
+* Change the Search Domain to bob.local
+* Save and exit nmtui
+* Reboot 
+* Join the realm: `sudo realm join bob.local`
+  * Enter password
+* To test for success use the command `realm list`
+
