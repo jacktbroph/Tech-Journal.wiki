@@ -88,16 +88,25 @@
 
 * NOTE: Make sure the Group Policy Management tools are installed on the MGMT1 server, otherwise it won’t show up for DC1/2
 * Go to Server Manager → DC1 → AD Users and Computers
-* Right click the domain name and add a new Group called “Workstations” with a scope of domain.local
-  * Add W1 and W2 to Workstations group
+* Right click the domain name and add a new Organizational Unit called “Windows Machines”
+  * Add W1, W2, and MGMT1 to the new OU
 * Go back to Server Manager → highlight DC1 and click the Tools tab → Group Policy Management → Forest: bob.local → Domains → bob.local
+* Click on Starter GPOs on the left → click Create Starter GPOs on the right 
+* Right click bob.local on the left and click on “Create a GPO in this domain, and Link it here…” 
+  * Name it GPO remote update firewall (it can be called anything)
+  * Under Source Starter GPO, select Group Policy Remote Update Firewall Ports
+  * Click OK
+* In the left pane again, click bob.local
+* On the right side, go to the Linked Group Policy Objects tab, click the new GPO and move it above the Default Domain Policy with the arrows to the left of the GPO
 * Right click Group Policy Objects → go to New → name the GPO “Workstation RDP” 
 * Right click the new GPO and go to Edit
 * Follow the path Computer Configuration → Policies → Windows Settings → Security Settings → Windows Defender Advanced Firewall with Security →  Windows Defender Advanced Firewall with Security etc. 
   * Under Inbound Rules, create a new Predefined rule for Remote Desktop and allow the connection, then save the rule
   * Create another Predefined rule, this time for Network Discovery; create all the rules and allow the connection
-* Click the Workstation RDP policy → go to Security Filtering on the right → click Add → add the Workstations group to the policy
-* Refresh the GPO and run `gpupdate /force` on each machine
+  * Close the window
+* Click the Group Policy Objects on the left side → click and drag the Workstation RDP GPO into the Windows Machines OU → click OK
+* Click the Windows Machines OU → right click the GPO → click Enforce
+* Right click the Windows Machines OU → click Group Policy Update → click Yes to force the GP update → click Close when the updates are completed
 
 ## Resources
 
@@ -105,3 +114,4 @@
 * https://pureinfotech.com/change-pc-name-windows-10/ → How to change hostname using cmd
 * https://www.petri.com/add-computer-to-domain-powershell/ → How to join domain via powershell
 * https://docs.microsoft.com/en-us/windows-server/networking/branchcache/deploy/use-group-policy-to-configure-domain-member-client-computers → Group Policy Management
+* https://www.petri.com/force-remote-group-policy-update-gpmc → remote GPO updates
