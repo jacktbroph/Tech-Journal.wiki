@@ -110,7 +110,28 @@
 
 #### GPO Wallpaper
 
-* stuff
+* Create a folder on your desktop called “Backgrounds”
+  * Add a picture/pictures to the folder to be the background across all Windows systems
+* Share the folder by right clicking it, going to Properties, going to the Sharing tab, Advanced Sharing, and checking the Share box
+* Before you close the box, check the Permissions of Everyone and ensure it is set to Read only. Now Apply and click OK
+* Go to the Security tab and add Domain Users with Read & Execute permissions, then click OK
+* In the Group Policy Management Console, create a new GPO policy named “Corporate Wallpaper”, then right click and edit the policy
+  * Under User Configuration → Policies → Administrative Templates → Desktop → Desktop → double click “Desktop Wallpaper” on the right
+  * Set the active bubble to Enabled 
+  * Under “Wallpaper Name”, enter the UNC path of the picture in your shared backgrounds folder
+
+![image](https://user-images.githubusercontent.com/60084086/80774913-36a7a600-8b2c-11ea-921c-c994a80d1a83.png)
+  * Save/Apply the policy
+* Return to the GPOs tab in the GP Management Console
+* Drag the Wallpaper policy into the Windows Machines OU, accept the link creation, move the GPO to the top of the Link Order, and make sure the policy is Enforced
+* Add a Network Location to EACH WINDOWS MACHINE (right click This PC)
+  * Click Next
+  * Choose a custom network location
+  * Enter “\\MGMT1\Backgrounds” and press Next
+  * Leave the default name for the location
+  * Click Finish
+* Right click the Windows Machines OU (on MGMT1) and force a GP UPdate
+
 ***
 
 ## Resources
