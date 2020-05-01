@@ -134,7 +134,7 @@
 
 ***
 
-## Add Linux sudo group via AD
+#### Add Linux sudo group via AD
 
 * Server Manager → AD Users and Computers
 * Right click bob.local
