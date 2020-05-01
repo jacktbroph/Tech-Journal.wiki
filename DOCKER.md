@@ -38,4 +38,34 @@
   * Change primary DNS address: `172.16.1.12`
   * Change secondary DNS Address `172.16.1.13`
 
+***
+
+## Disable root SSH
+
+* Edit the sshd_config file: `sudo nano /etc/ssh/sshd_config`
+* Change the value of 'PermitRootLogin' from 'yes' to 'no'
+* Restart the SSH service: `sudo service ssh restart`
+
+***
+
+## Install Docker
+
+* Update Existing Packages with: `sudo apt update`
+* `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+* `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"`
+* `sudo apt update`
+* Confirm that you are installing from the Docker repo: `apt-cache policy docker-ce`
+* Install Docker: `sudo apt install docker-ce`
+* Check if Docker is running: `sudo systemctl status docker`
+* Add Named User to 'docker' Group: `sudo usermod -aG docker bob`
+* Confirm User Has Been Added to Group: `id -nG`
+
+*** Install Docker-Compose Package
+
+* Install Docker-Compose Package: `sudo curl -L https://github.com/docker/compose/releases/download/1.25.4/docker-compose-* `uname -s-uname -m` -o /usr/local/bin/docker-compose`
+* Set Permissions: `sudo chmod +x /usr/local/bin/docker-compose`
+* Verify Installation: `docker-compose --version`
+
+
 
