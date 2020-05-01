@@ -108,7 +108,7 @@
 * Click the Windows Machines OU → right click the GPO → click Enforce
 * Right click the Windows Machines OU → click Group Policy Update → click Yes to force the GP update → click Close when the updates are completed
 
-# GPO Wallpaper
+### GPO Wallpaper
 
 * stuff
 ***
