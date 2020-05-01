@@ -92,7 +92,7 @@
   * Add W1, W2, and MGMT1 to the new OU
 * Go back to Server Manager → highlight DC1 and click the Tools tab → Group Policy Management → Forest: bob.local → Domains → bob.local
 * Click on Starter GPOs on the left → click Create Starter GPOs on the right 
-* Right click bob.local on the left and click on “Create a GPO in this domain, and Link it here…” 
+* Right click bob.local on the left pane and click on “Create a GPO in this domain, and Link it here…” 
   * Name it GPO remote update firewall (it can be called anything)
   * Under Source Starter GPO, select Group Policy Remote Update Firewall Ports
   * Click OK
@@ -107,6 +107,11 @@
 * Click the Group Policy Objects on the left side → click and drag the Workstation RDP GPO into the Windows Machines OU → click OK
 * Click the Windows Machines OU → right click the GPO → click Enforce
 * Right click the Windows Machines OU → click Group Policy Update → click Yes to force the GP update → click Close when the updates are completed
+
+# GPO Wallpaper
+
+* stuff
+***
 
 ## Resources
 
