@@ -130,7 +130,26 @@
   * Enter “\\MGMT1\Backgrounds” and press Next
   * Leave the default name for the location
   * Click Finish
-* Right click the Windows Machines OU (on MGMT1) and force a GP Update on all devices
+  * Right click the Windows Machines OU (on MGMT1) and force a GP Update on all devices
+
+***
+
+## Add Linux sudo group via AD
+
+* Server Manager → AD Users and Computers
+* Right click bob.local
+* Add new group called “linux-admins”
+* Click OK
+  * Go to Properties on “linux-admins”
+  * Navigate to Members tab
+  * Add Domain Controllers and Domain Admins groups to the list
+  * Click Apply and OK
+  * Reload the domain tree
+* (On each Linux machine)
+* Edit the /etc/sudoers file
+  * Add “%bob.local\\linux-admins    ALL=(ALL)  ALL” to the file and save
+* Log out and back in with a domain account
+* Try a root command
 
 ***
 
