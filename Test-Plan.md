@@ -15,6 +15,6 @@ Routing (Kabien Gardner) | To test this, I will ping all non-redundant machines,
 8 () | A remote desktop session will be established from W1 to W2 | The RDP session should connect and be usable |
 9 () | The managed systems will be checked for the new wallpaper applied via Group Policy | MGMT1 and W1/2 should have a new wallpaper when the Group Policy is applied |
 11 () | Ansible will install a new apt package to managed systems | DOCKER files will show the apt package that was installed via Ansible |
-12 () | Ansible will install a new yum package to managed systems | DHCP/UTIL files will show the yum package that was installed via Ansible |
-13 () | The created local Linux user account will login to a system on the network | The user created with Ansible should be able to login to any Linux system |
-14 () | The created local Windows user account will login to a system on the network | The user created with Ansible should be able to login to any Windows system |
+12 () | Ansible will install a new yum package to managed systems | DHCP/UTIL files will show the yum package that was installed via Ansible | We were not able to install a new yum package using ansible | Failure
+13 () | The created local Linux user account will login to a system on the network | The user created with Ansible should be able to login to any Linux system | We were not able to create a local Linux user | Failure
+14 () | The created Windows Domain user account will login to a system on the network | The user created with Ansible should be able to login to any Windows system | We were not able to create a local Windows Domain User | Failure
