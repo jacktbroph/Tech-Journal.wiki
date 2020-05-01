@@ -130,7 +130,7 @@
   * Enter “\\MGMT1\Backgrounds” and press Next
   * Leave the default name for the location
   * Click Finish
-* Right click the Windows Machines OU (on MGMT1) and force a GP UPdate
+* Right click the Windows Machines OU (on MGMT1) and force a GP Update on all devices
 
 ***
 
