@@ -10,7 +10,7 @@ Our task is to configure NAT on Router 1 to translate  to the web server's local
 # Lab Notes
 
 
-### Configure Interfaces on Router 1 (R1):
+## Configure Interfaces on Router 1 (R1):
 
 * `Router>enable`
 * `Router#configure terminal`
@@ -24,7 +24,7 @@ Our task is to configure NAT on Router 1 to translate  to the web server's local
 * `R1(config-if)#no shutdown`
 * `R1(config-if)#exit`
 
-### Configure Interfaces on Router 0 (R0):
+## Configure Interfaces on Router 0 (R0):
 
 * `Router>enable`
 * `Router#configure terminal`
@@ -40,6 +40,8 @@ Our task is to configure NAT on Router 1 to translate  to the web server's local
 * `R0(config-if)#no shutdown`
 * `R0(config-if)#exit`
 
-### Configure Routing
+## Configure Routing
 
-#### On Router 1:
+### On Router 1:
+
+* 
