@@ -40,6 +40,18 @@ For this lab,  we are going to configure the topology below so that the private 
 ## Configure Routing:
 
 #### On Router 1: 
+
 * Set the Default Route (or Gateway of Last Resort) to Router 2:
   * `ip route 0.0.0.0 0.0.0.0 30.0.0.2`
+
+## Configure PAT on Router 1:
+
+#### Define "Inside" and "Outside" interfaces:
+
+* `R1(config)#interface fastEthernet 0/0`
+* `R1(config-if)#ip nat inside`
+* `R1(config-if)#exit`
+* `R1(config)#interface serial 0/0/0`
+* `R1(config-if)#ip nat outside`
+* `R1(config-if)#exit`
 
