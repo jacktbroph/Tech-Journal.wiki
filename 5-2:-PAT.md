@@ -55,7 +55,8 @@ For this lab,  we are going to configure the topology below so that the private 
 * `R1(config-if)#ip nat outside`
 * `R1(config-if)#exit`
 
-#### Create the Static Rule:
+#### Create Address Pool named "test" for the Public IP addresses that 192.168 clients can use:
 
-* `R1(config)#ip nat inside source static 192.168.0.0 30.0.0.120`
+* `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
+#### Create an access-list that defines which internal IP's can use the Public IP pool test:
