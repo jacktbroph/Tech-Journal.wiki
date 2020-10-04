@@ -55,3 +55,7 @@ For this lab,  we are going to configure the topology below so that the private 
 * `R1(config-if)#ip nat outside`
 * `R1(config-if)#exit`
 
+#### Create the Static Rule:
+
+* `R1(config)#ip nat inside source static 192.168.0.0 30.0.0.120`
+
