@@ -1,6 +1,6 @@
 # Jack's Tech Journals
 
-## Course Journal
+## Courses
 
 * [[SYS-265]]
 * [[NET-330]]
