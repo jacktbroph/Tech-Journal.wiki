@@ -60,3 +60,10 @@ For this lab,  we are going to configure the topology below so that the private 
 * `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
 #### Create an access-list that defines which internal IP's can use the Public IP pool test:
+
+* `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
+
+#### Assign pool and access rule to interface with nat statement:
+
+* `R1(config)#ip nat inside source list 1 pool test overload`
+
