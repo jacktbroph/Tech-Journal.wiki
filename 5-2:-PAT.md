@@ -67,3 +67,7 @@ For this lab,  we are going to configure the topology below so that the private 
 
 * `R1(config)#ip nat inside source list 1 pool test overload`
 
+### Verify PAT:
+
+* On R1, type this command:
+  * `R1#show ip nat translations`
