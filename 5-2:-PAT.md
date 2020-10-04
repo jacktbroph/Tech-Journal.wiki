@@ -27,12 +27,19 @@ For this lab,  we are going to configure the topology below so that the private 
 * `Router#configure terminal`
 * `Router(config)#hostname R2`
 * `R2(config)#interface fastethernet 0/0`
-* `R2(config-if)#ip address 30.0.0.1 255.0.0.0`
+* `R2(config-if)#ip address 20.0.0.1 255.0.0.0`
 * `R2(config-if)#no shutdown`
 * `R2(config-if)#exit`
 * `R2(config)#interface serial 0/0/0`
-* `R2(config-if)#ip address 20.0.0.1 255.0.0.0`
+* `R2(config-if)#ip address 30.0.0.2 255.0.0.0`
 * `R2(config-if)#clock rate 64000`
 * `R2(config-if)#bandwidth 64`
 * `R2(config-if)#no shutdown`
 * `R2(config-if)#exit`
+
+## Configure Routing:
+
+#### On Router 1: 
+* Set the Default Route (or Gateway of Last Resort) to Router 2:
+  * `ip route 0.0.0.0 0.0.0.0 30.0.0.2`
+
