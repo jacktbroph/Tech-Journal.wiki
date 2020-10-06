@@ -46,4 +46,11 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 * Skiff Gateway:
   * `192.168.1.2`
 
-###
+### Burlington Telecom Server:
+
+* Server-PT:
+  * IP: `153.104.18.X`
+  * Netmask: `255.255.255.0`
+
+* BT Server Gateway:
+  * `153.104.18.X`
