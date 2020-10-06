@@ -67,5 +67,6 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 ### Create Address Pool
 
-
+* On CC Border Router type this command:
+  * `ip nat pool test 219.93.144.20 219.93.144.20 netmask 255.255.255.0`
 
