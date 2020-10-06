@@ -70,3 +70,13 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 * On CC Border Router type this command:
   * `ip nat pool test 219.93.144.20 219.93.144.20 netmask 255.255.255.0`
 
+### Create Access List
+
+* On CC Border Router type this commands:
+  * `access-list 1 permit 192.168.3.0 0.0.0.255`
+  * `access-list 1 permit 192.168.1.0 0.0.0.255`
+
+### Assign Pool and Access Rule
+
+* On CC Border Router type this command:
+  * `ip nat inside source list 1 pool test overload`
