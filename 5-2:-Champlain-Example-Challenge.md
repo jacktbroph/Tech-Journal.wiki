@@ -54,3 +54,6 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 * BT Server Gateway:
   * `153.104.18.X`
+
+***
+
