@@ -20,4 +20,17 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 * Foster Gateway:
   * `192.168.3.2`
 
-#### 
+#### Ireland:
+
+* Internal SRV:
+  * IP: `192.168.7.3`
+  * Netmask: `255.255.255.0`
+
+* Pub Web SRV:
+  * IP: `192.168.7.4`
+  * Netmask: `255.255.255.0`
+
+* Ireland Gateway:
+  * `192.168.7.2`
+
+###
