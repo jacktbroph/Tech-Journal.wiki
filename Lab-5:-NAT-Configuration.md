@@ -4,4 +4,4 @@
 
 * [[5-1: Static NAT]]
 * [[5-2: PAT]]
-
+* [[5-2: Champlain Example Challenge]]
