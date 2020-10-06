@@ -5,5 +5,13 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 # Lab Notes
 
-## Configure IP's/Gateways on all PC's/Servers using table:
+## IP's and Gateways for PC's and Servers
+
+#### Foster:
+* Foster PC1:
+  * IP: `192.168.3.3`
+  * Netmask: `255.255.255.0`
+* Foster PC2:
+  * IP: `192.168.3.4`
+  * Netmask: `255.255.255.0`
 
