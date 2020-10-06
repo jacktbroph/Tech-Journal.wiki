@@ -57,11 +57,15 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 ***
 
-## Define Inside and Outside Interfaces
+## Configure PAT
+
+### Define Inside and Outside Interfaces
 
 * On CC Border Router:
   * Set FE 0/0 as "inside"
   * set FE 0/1 as "outside"
+
+### Create Address Pool
 
 
 
