@@ -7,7 +7,7 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 ## IP's and Gateways for PC's and Servers
 
-#### Foster:
+### Foster:
 
 * Foster PC1:
   * IP: `192.168.3.3`
@@ -20,7 +20,7 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 * Foster Gateway:
   * `192.168.3.2`
 
-#### Ireland:
+### Ireland:
 
 * Internal SRV:
   * IP: `192.168.7.3`
@@ -32,5 +32,18 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 
 * Ireland Gateway:
   * `192.168.7.2`
+
+### Skiff:
+
+* Skiff PC1:
+  * IP: `192.168.1.3`
+  * Netmask: `255.255.255.0`
+
+* Skiff PC2:
+  * IP: `192.168.1.4`
+  * Netmask: `255.255.255.0`
+
+* Skiff Gateway:
+  * `192.168.1.2`
 
 ###
