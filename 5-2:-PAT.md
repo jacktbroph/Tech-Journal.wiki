@@ -7,29 +7,19 @@ For this lab,  we are going to configure the topology below so that the private 
 
 ## Configure Router Interfaces:
 
+(Refer to Lab 5-1 for config commands)
+
 #### On Router 1:
 
-* `Router>enable`
-* `Router#configure terminal`
-* `Router(config)#hostname R1`
-* `R1(config)#interface fastethernet 0/0`
-* `R1(config-if)#ip address 192.168.0.1 255.255.255.0`
-* `R1(config-if)#no shutdown`
-* `R1(config-if)#exit`
-* `R1(config)#interface serial 0/0/0`
-* `R1(config-if)#ip address 30.0.0.1 255.0.0.0`
-* `R1(config-if)#no shutdown`
-* `R1(config-if)#exit`
+* FastEthernet 0/0 IP/Netmask: `192.168.0.1 255.255.255.0`
+
+* Serial 0/0/0 IP/Netmask: `30.0.0.1 255.0.0.0`
 
 #### On Router 2:
 
-* `Router>enable`
-* `Router#configure terminal`
-* `Router(config)#hostname R2`
-* `R2(config)#interface fastethernet 0/0`
-* `R2(config-if)#ip address 20.0.0.1 255.0.0.0`
-* `R2(config-if)#no shutdown`
-* `R2(config-if)#exit`
+
+* FastEthernet 0/0 IP/Netmask: `20.0.0.1 255.0.0.0`
+
 * `R2(config)#interface serial 0/0/0`
 * `R2(config-if)#ip address 30.0.0.2 255.0.0.0`
 * `R2(config-if)#clock rate 64000`
