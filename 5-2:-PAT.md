@@ -3,9 +3,9 @@ For this lab,  we are going to configure the topology below so that the private 
 
 ***
 
-# Lab Notes
 
-## Configure Router Interfaces:
+
+# Configure Router Interfaces:
 
 (Refer to Lab 5-1 for config commands)
 
@@ -20,30 +20,24 @@ For this lab,  we are going to configure the topology below so that the private 
 
 * FastEthernet 0/0 IP/Netmask: `20.0.0.1 255.0.0.0`
 
-* `R2(config)#interface serial 0/0/0`
-* `R2(config-if)#ip address 30.0.0.2 255.0.0.0`
-* `R2(config-if)#clock rate 64000`
-* `R2(config-if)#bandwidth 64`
-* `R2(config-if)#no shutdown`
-* `R2(config-if)#exit`
+Serial 0/0/0 IP/Netmask: 
+* `R2(config-if)#ip address `30.0.0.2 255.0.0.0`
 
-## Configure Routing:
+
+# Configure Routing:
 
 #### On Router 1: 
 
-* Set the Default Route (or Gateway of Last Resort) to Router 2:
+* Set Default Route to Router 2:
   * `ip route 0.0.0.0 0.0.0.0 30.0.0.2`
 
-## Configure PAT on Router 1:
+# Configure PAT on Router 1:
 
-#### Define "Inside" and "Outside" interfaces:
+#### Define Inside/Outside interfaces:
 
-* `R1(config)#interface fastEthernet 0/0`
-* `R1(config-if)#ip nat inside`
-* `R1(config-if)#exit`
-* `R1(config)#interface serial 0/0/0`
-* `R1(config-if)#ip nat outside`
-* `R1(config-if)#exit`
+* FastEthernet 0/0: Inside
+
+* Serial 0/0/0: Outside
 
 #### Create Address Pool named "test" for the Public IP addresses that 192.168 clients can use:
 
@@ -57,7 +51,7 @@ For this lab,  we are going to configure the topology below so that the private 
 
 * `R1(config)#ip nat inside source list 1 pool test overload`
 
-### Verify PAT:
+# Verify PAT:
 
 * On R1, type this command:
   * `R1#show ip nat translations`
