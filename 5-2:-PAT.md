@@ -54,3 +54,5 @@ For this lab,  we are going to configure the topology below so that the private 
 
 * On R1, type this command:
   * `R1#show ip nat translations`
+
+# Using Simulation Mode
