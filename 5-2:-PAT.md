@@ -20,8 +20,7 @@ For this lab,  we are going to configure the topology below so that the private 
 
 * FastEthernet 0/0 IP/Netmask: `20.0.0.1 255.0.0.0`
 
-Serial 0/0/0 IP/Netmask: 
-* `R2(config-if)#ip address `30.0.0.2 255.0.0.0`
+* Serial 0/0/0 IP/Netmask: `30.0.0.2 255.0.0.0`
 
 
 # Configure Routing:
@@ -39,15 +38,15 @@ Serial 0/0/0 IP/Netmask:
 
 * Serial 0/0/0: Outside
 
-#### Create Address Pool named "test" for the Public IP addresses that 192.168 clients can use:
+#### Make "test" Address Pool for the Public IP for 192.168 client use:
 
 * `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
 
-#### Create an access-list that defines which internal IP's can use the Public IP pool test:
+#### Make an access-list that defines which internal IP's can use the Public IP pool test:
 
 * `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
 
-#### Assign pool and access rule to interface with nat statement:
+#### Assign pool and access rule:
 
 * `R1(config)#ip nat inside source list 1 pool test overload`
 
