@@ -1,9 +1,6 @@
 # Lab Description
-Configuring of static NAT is straight forward. In this example, we have a web server connected to Router 1. Our web server is using the Private IP address of 10.0.0.2.
 
-Our goal is to "masquerade" the source IP so we want to use  a static "mapping" of 50.0.0.1 as the public IP address for this server.
-
-Our task is to configure NAT on Router 1 to translate  to the web server's local IP of 10.0.0.2  to a public address of  50.0.0.1.
+In this lab we want to masquerade the source IP and use a static mapping of 50.0.0.1 as the public IP for this server.
 
 ***
 
@@ -52,7 +49,7 @@ Our task is to configure NAT on Router 1 to translate  to the web server's local
 
 ## Configure Static NAT on Router 1:
 
-#### Define "Inside" and "Outside" on your NAT interfaces:
+#### Define Inside and Outside interfaces:
 
 * `R1(config)#interface fastEthernet 0/0`
 * `R1(config-if)#ip nat inside`
@@ -61,6 +58,6 @@ Our task is to configure NAT on Router 1 to translate  to the web server's local
 * `R1(config-if)#ip nat outside`
 * `R1(config-if)#exit`
 
-#### Create the Static Rule:
+#### Create Static Rule:
 
 * `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
