@@ -56,3 +56,6 @@ For this lab,  we are going to configure the topology below so that the private 
   * `R1#show ip nat translations`
 
 # Using Simulation Mode
+
+* By going into simulation mode in the bottom right, you can view the processes packet-by-packet
+
