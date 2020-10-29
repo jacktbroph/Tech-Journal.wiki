@@ -29,11 +29,16 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
 * `Router(config-router)# neighbor 192.168.3.2 remote-as 34908` (this is defining Partner Company as a peer)
 * `Router(config-router)# neighbor 192.168.4.2 remote-as 5132` (This is defining Customer Company as a peer)
 
-#### Advetise the networks that the router is responsible for (not the .2 networks)
+#### Advertise the networks that the router is responsible for (not the .2 networks)
 * `Router(config-router)# network 192.168.4.0 mask 255.255.255.252`
 * `Router(config-router)# network 192.168.3.0 mask 255.255.255.252`
 * (Pacific ISP is not responsible for 192.168.1.0)
 
 ***
 #### Do this for Pacific ISP, Vermont ISP, PARTNEREED Company, and CUSTOMER Company.
-* You do not need to define networks for BTV Router since you already did via 
+* You do not need to advertise networks for BTV Router since you already did it at the start of the lab, but make sure you still define Vermont ISP as a neighbor.
+
+* If this is done correctly, all PC's on all networks should be able to ping each other.
+
+* REMEMBER: if you need to reset your bgp configurations on a router, type this command:
+  * `Router(config)# no router bgp 1010` (This would reset the configuration on Vermont ISP)
