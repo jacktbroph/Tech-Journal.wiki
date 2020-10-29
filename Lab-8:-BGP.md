@@ -28,4 +28,7 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
 * `Router(config-router)# neighbor 192.168.3.2 remote-as 34908` (this is defining Partner Company as a peer)
 * `Router(config-router)# neighbor 192.168.4.2 remote-as 5132` (This is defining Customer Company as a peer)
 
-####
+#### Advetise the networks that the router is responsible for (not the .2 networks)
+* `Router(config-router)# network 192.168.4.0 mask 255.255.255.252`
+* `Router(config-router)# network 192.168.3.0 mask 255.255.255.252`
+* (Pacific ISP is not responsible for 192.168.1.0)
