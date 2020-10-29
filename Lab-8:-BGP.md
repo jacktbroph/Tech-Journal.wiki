@@ -18,6 +18,7 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
   * `BTV-Router(config-router)# default-information originate`
 
 * In the BGP config, advertise Foster's routes:
+  * `BTV-Router(config)# router bgp 3033`
   * `BTV-Router(config-router)# redistribute ospf 1`
 
 #### Define BGP Router Instances:
@@ -32,3 +33,7 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
 * `Router(config-router)# network 192.168.4.0 mask 255.255.255.252`
 * `Router(config-router)# network 192.168.3.0 mask 255.255.255.252`
 * (Pacific ISP is not responsible for 192.168.1.0)
+
+***
+#### Do this for Pacific ISP, Vermont ISP, PARTNEREED Company, and CUSTOMER Company.
+* You do not need to define networks for BTV Router since you already did via 
