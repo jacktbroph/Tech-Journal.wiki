@@ -19,3 +19,10 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
 
 * In the BGP config, advertise Foster's routes:
   * `BTV-Router(config-router)# redistribute ospf 1`
+
+#### Define BGP Router Instances:
+* On Pacific ISP Router:
+  * router bgp 1
+
+#### Identify Its Peers:
+*
