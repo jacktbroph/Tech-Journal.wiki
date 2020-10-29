@@ -21,8 +21,11 @@ In this lab we will be configuring BGP so that all pcs in and out of Foster 202 
   * `BTV-Router(config-router)# redistribute ospf 1`
 
 #### Define BGP Router Instances:
-* On Pacific ISP Router:
-  * router bgp 1
+* `Router(config)# router bgp 2054`
 
 #### Identify Its Peers:
-*
+* `Router(config-router)# neighbor 192.168.1.1 remote-as 1010` (This is defining Vermont ISP as a peer)
+* `Router(config-router)# neighbor 192.168.3.2 remote-as 34908` (this is defining Partner Company as a peer)
+* `Router(config-router)# neighbor 192.168.4.2 remote-as 5132` (This is defining Customer Company as a peer)
+
+####
