@@ -1,13 +1,27 @@
 
 ## Commands to Navigate Modes on Switches and Routers:
 
-#### Terminal Configuration Mode: 
+#### Enable
+* Enable the router: `>enable`
+* Once enabled, your line will start with `#`
 
+
+#### Terminal Configuration Mode: 
 * Enter Terminal Config Mode: `#configure terminal`
 * You will know when you are in conf mode when you bar starts with `(config)#`
 
 
 #### Interface Configuration Mode:
-
-* Enter Interface Conf Mode(once in term conf mode): `(config)#int fa0/1`
+* Enter Interface Conf Mode for Fast Ethernet 0/1: `(config)#int fa0/1`
 * Once in, you line should start with `(config-if)#`
+
+
+## Commands For VLANS:
+
+#### Create VLANS:
+* Create vlan 100: `(config)#vlan 100`
+* Name the vlan "Staff": `(config-vlan)#name Staff`
+
+
+#### Configure Interfaces in Ranges:
+*
