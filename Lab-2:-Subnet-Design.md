@@ -24,4 +24,7 @@
 
 
 #### Configure Interfaces in Ranges:
-*
+* Enter a range of interfaces: `(config)#int range fa0/4-8`
+* Define the ports in the range to vlan 100: `(config-if-range)#switchport access vlan 100`
+
+
