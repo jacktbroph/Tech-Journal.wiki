@@ -1,5 +1,5 @@
 
-## Commands to Navigate Modes on Switches and Routers:
+## Commands to Navigate Modes on Switches and Routers
 
 #### Enable
 * Enable the router: `>enable`
@@ -16,7 +16,7 @@
 * Once in, you line should start with `(config-if)#`
 
 
-## Commands For VLANS:
+## Commands For VLANs
 
 #### Create VLANS:
 * Create vlan 100: `(config)#vlan 100`
@@ -26,5 +26,9 @@
 #### Configure Interfaces in Ranges:
 * Enter a range of interfaces: `(config)#int range fa0/4-8`
 * Define the ports in the range to vlan 100: `(config-if-range)#switchport access vlan 100`
+
+
+## Setting "Access" and "Trunk" Ports
+
 
 
