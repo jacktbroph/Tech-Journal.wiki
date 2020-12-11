@@ -30,5 +30,6 @@
 
 ## Setting "Access" and "Trunk" Ports
 
-
+* On the switch of choice, under the "Config" tab, click on the interface you want to change
+* To the left there will be an box with the option to use the interface on "access" or "trunk"
 
