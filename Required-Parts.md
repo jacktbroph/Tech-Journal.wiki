@@ -15,5 +15,8 @@ These are the Aspects of the project that are required in order for it to be suc
 ## Export to Spreadsheet
 * Pertaining to the custom recipe list, the code must have a function which allows the user to export their custom recipe list to an excel spreadsheet so they can have a physical copy.
 
+## GUI
+* This part will be a challenge but I would like the program to include a graphical interface. This will be the most challenging part of the project and will most likely require the most time to implement.
+
 
 
