@@ -9,5 +9,11 @@ These are the Aspects of the project that are required in order for it to be suc
 * The program will need a variety of functions pertaining to creating lists and dictionaries
 * These lists and dictionaries will be essential for creating and storing things such as Grocery lists, Ingredient Lists, Recipes, Nutritional Facts, and such.
 
-##
+## Call to Website API's
+* In order to obtain information such as recipes, recipes prices, ingredients, and cooking instructions, we will need the program to be able to call upon the API's of various cooking-related websites to gather the information needed.
+
+## Export to Spreadsheet
+* Pertaining to the custom recipe list, the code must have a function which allows the user to export their custom recipe list to an excel spreadsheet so they can have a physical copy.
+
+
 
