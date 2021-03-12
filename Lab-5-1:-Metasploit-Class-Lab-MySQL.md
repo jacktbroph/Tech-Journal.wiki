@@ -10,4 +10,5 @@
 * In the Metasploit console type the following command: `msf5 > info MODULE`
 
 
-
+### How to Enter MySQL Module
+* In Metasploit, type the command: `use auxiliary/scanner/mysql/mysql_login`
