@@ -17,3 +17,4 @@
 
 ### How to Enter MySQL
 * In Metasploit type the following command: `mysql -u root -p -h 192.168.119.129`
+* Enter the root password when prompted
