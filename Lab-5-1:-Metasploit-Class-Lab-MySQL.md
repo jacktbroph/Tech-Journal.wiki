@@ -14,3 +14,6 @@
 
 ### How to Enter SSH Module
 * In Metasploit, type the following command: `use auxiliary/scanner/ssh/ssh_login`
+
+### How to Enter MySQL
+* In Metasploit type the following command: `mysql -u root -p -h 192.168.119.129`
