@@ -4,4 +4,3 @@ This page serves to document the issues that held me back from completing the ob
 
 * Need to figure out a way to save the user's Pantry and Shopping list
 * Need to figure out how to make the lists look better and more organized for the user
-* 
