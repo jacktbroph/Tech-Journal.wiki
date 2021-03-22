@@ -13,17 +13,21 @@ This is where the timeline for my project will be documented. The idea of this t
 * Found API's that can be used for Recipe's and Ingredients
 * Completed most functions for the pantry
 
-## Week 9 Goals:
+## Week 9 Goals
 
 #### Things to Accomplish:
 * Finish all functions for Pantry
 * Add functions for Shopping List
 * Make lists look better/easier to use
-* Start trying to add functions to fetch data from API's
+* Start trying to add functions to fetch data from API's for the 
 
 #### Things Accomplished:
 
 ## Week 10 Goals
+#### Things to Accomplish:
+* Finish API Functions
+* Start trying to implement GUI if possible
+* 
 
 ## Functions to Export Custom List to Spreadsheet created
 
