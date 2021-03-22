@@ -1,7 +1,7 @@
 # Project Timeline
 This is where the timeline for my project will be documented. The idea of this timeline will be to map out the creation of the project and keep me on track.
 
-## Week 8 Progress
+## Week 8 Goals
 
 #### Things to Accomplish:
 * Write base code
@@ -12,9 +12,18 @@ This is where the timeline for my project will be documented. The idea of this t
 * Completed base code.
 * Found API's that can be used for Recipe's and Ingredients
 * Completed most functions for the pantry
-## Functions for lists and Dictionaries Created
 
-## Website's Found and API's are Implemented Into Code
+## Week 9 Goals:
+
+#### Things to Accomplish:
+* Finish all functions for Pantry
+* Add functions for Shopping List
+* Make lists look better/easier to use
+* Start trying to add functions to fetch data from API's
+
+#### Things Accomplished:
+
+## Week 10 Goals
 
 ## Functions to Export Custom List to Spreadsheet created
 
