@@ -24,7 +24,7 @@ This is where the timeline for my project will be documented. The idea of this t
 #### Things Accomplished:
 * All functions for pantry completed
 * All functions for shopping list completed
-* 
+* Pantry and Shopping List can now be exported to csv files
 
 ## Week 10 Goals
 #### Things to Accomplish:
