@@ -5,3 +5,6 @@ https://rapidapi.com/blog/recipe-apis/
 
 ## Website For General Recipes
 https://www.allrecipes.com/
+
+## Article on Python GUI's
+https://realpython.com/pysimplegui-python/#getting-started-with-pysimplegui
