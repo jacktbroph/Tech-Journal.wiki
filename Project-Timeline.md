@@ -19,9 +19,12 @@ This is where the timeline for my project will be documented. The idea of this t
 * Finish all functions for Pantry
 * Add functions for Shopping List
 * Make lists look better/easier to use
-* Start trying to add functions to fetch data from API's for the 
+* Start trying to add functions to fetch data from API's for the recipes
 
 #### Things Accomplished:
+* All functions for pantry completed
+* All functions for shopping list completed
+* 
 
 ## Week 10 Goals
 #### Things to Accomplish:
