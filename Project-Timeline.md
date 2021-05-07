@@ -35,17 +35,28 @@ This is where the timeline for my project will be documented. The idea of this t
 * Did Research into GUI
 
 ## Week 11 Goals
-### Things to Accomplish:
+#### Things to Accomplish:
 * Work on API functions
+* Work on GUI
+
+#### Things Accomplished:
+* Decided on Tkinter for GUI
+* Decided on Spoonacular API for recpies/ingredients
 
 ## Week 12 Goals
+#### Things to Accomplish:
+* Implement Widgets in GUI
 
+#### Things Accomplished:
+* Wrote Code for grocery and pantry widgets
 
 # Week 13 Goals 
-
+* Shift Focus to API's
+* If possible, work on more of the widgets
 
 # Week 14 Goals
-
+#### Things to Accomplish
+* Drop GUI and try to focus on command line code again
 
 # Week 15 Goals
 
