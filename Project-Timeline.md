@@ -28,13 +28,24 @@ This is where the timeline for my project will be documented. The idea of this t
 
 ## Week 10 Goals
 #### Things to Accomplish:
-* Finish API Functions
+* Start API Functions
 * Start trying to implement GUI if possible
-* 
 
-## Functions to Export Custom List to Spreadsheet created
+#### Things Accomplished:
+* Did Research into GUI
 
-## Graphical Interface Implemented
+## Week 11 Goals
+### Things to Accomplish:
+* Work on API functions
 
-## Fine Tuning and Troubleshooting
+## Week 12 Goals
+
+
+# Week 13 Goals 
+
+
+# Week 14 Goals
+
+
+# Week 15 Goals
 
