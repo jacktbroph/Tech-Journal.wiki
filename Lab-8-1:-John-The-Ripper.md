@@ -5,4 +5,10 @@
 * MAKE SURE TO SUDO! Unelevated users cannot use the john command.
 
 #### Get copy of password file with Unshadow
-* `unshadow /etc/passwd /etc/shadow > mypasswd`
+* `sudo unshadow /etc/passwd /etc/shadow > mypasswd`
+
+#### Crack Password File
+* `sudo john mypasswd`
+
+#### Show Cracked Passwords
+* `sudo john --show mypasswd`
