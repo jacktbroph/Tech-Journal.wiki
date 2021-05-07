@@ -8,5 +8,5 @@ Domain Name: unh.edu
 
 
 #### DNS Recon Command
-* `dnsrecon -d unh.edu -t std
+* `dnsrecon -d unh.edu -t std`
 
