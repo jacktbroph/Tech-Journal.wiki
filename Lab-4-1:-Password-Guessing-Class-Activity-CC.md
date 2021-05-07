@@ -7,7 +7,7 @@
 * `cewl -w filename.txt -d 0 -`
 
 #### Using RSMANGLER
-* `
+* `cat devin.txt | rsmangler -y -T -m 9 -x 12 -d -f -> devin_pass.txt`
 
 #### Using Medusa
 
