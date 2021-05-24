@@ -17,6 +17,11 @@ These are my notes for Lab 1
 * Elevate to Sudo: `usermod -aG sudo jack`
 
 
-##
+## Setting static IP's:
+
+#### xbuntu:
+* Click on Network tab in top right
+* Click Wired Connection 1
+* 
 
 
