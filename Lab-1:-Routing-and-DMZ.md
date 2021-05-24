@@ -14,7 +14,7 @@ These are my notes for Lab 1
 
 ### CentOS: 
 * Enter nmtui: `nmtui`
-* Set System Hostnameto "web01-jack"
+* Set System Hostname to "web01-jack"
 
 ***
 # Creating Sudo Users:
