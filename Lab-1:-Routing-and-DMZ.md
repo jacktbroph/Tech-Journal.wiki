@@ -93,3 +93,7 @@ Tell fw1 to Forward DNZ Requests from DMZ:
 ### Modify Conf File on log01:
 * In the /etc/rsyslog.conf file under BOTH UDP and TCP:
   * Uncomment `$ModLoad imudp` and `UDPServerRun 514`
+
+### Configure rsyslog client on web01:
+* Create the file /etc/rsyslog.d/sec350.conf and add the following line:
+  * `user.notice @172.16.50.5`
