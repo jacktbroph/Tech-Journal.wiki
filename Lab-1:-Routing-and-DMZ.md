@@ -37,7 +37,7 @@ These are my notes for Lab 1
 
 ### Configuring Interfaces
 * Delete DHCP Interface: `delete interfaces ethernet eth0 address dhcp`
-* Set eth0's address to the WAN: `set interfaces ethernet eth0 address 10.0.17.113/24`
+* Set the Interface's address: `set interfaces ethernet eth0 address 10.0.17.113/24`
 * Set Interface Description: `set interfaces ethernet eth0 description SEC350-WAN`
-  * Do this for the DMZ and LAN as well
+* Do this for the DMZ and LAN as well
 * 
