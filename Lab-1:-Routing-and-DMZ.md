@@ -5,7 +5,11 @@ These are my notes for Lab 1
 
 ### xbuntu: 
 * `hostnamectl set-hostname rw01-jack`
-* `reboot`
+* `reboot` 
+
+### Vyos
+*
+
 
 ***
 # Creating Sudo Users:
@@ -26,3 +30,4 @@ These are my notes for Lab 1
   * Add the DNS server below
   * Save
 
+***
