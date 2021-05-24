@@ -1,11 +1,19 @@
 These are my notes for Lab 1
 ***
 
-## Linux
+# Linux
 
-### Setting Hostnames:
+## Setting Hostnames:
 
-##### xbuntu: 
+#### xbuntu: 
 * `hostnamectl set-hostname rw01-jack`
+* reboot
+
+
+## Creating Sudo Users:
+
+#### xbuntu:
+* `adduser jack`
+* ``
 
 
