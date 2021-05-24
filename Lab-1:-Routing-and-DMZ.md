@@ -33,3 +33,7 @@ These are my notes for Lab 1
   * Save
 
 ***
+# Vyos Configuration
+
+### Configuring Interfaces
+* Delete DHCP Interface: 
