@@ -8,7 +8,8 @@ These are my notes for Lab 1
 * `reboot` 
 
 ### Vyos
-*
+* `set system host-name fw01-jack`
+* DONT FORGET TO COMMIT AND SAVE!!!!
 
 
 ***
