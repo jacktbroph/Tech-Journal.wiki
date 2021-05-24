@@ -17,3 +17,6 @@ These are my notes for Lab 1
 * Elevate to Sudo: `usermod -aG sudo jack`
 
 
+##
+
+
