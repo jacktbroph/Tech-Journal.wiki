@@ -36,4 +36,5 @@ These are my notes for Lab 1
 # Vyos Configuration
 
 ### Configuring Interfaces
-* Delete DHCP Interface: 
+* Delete DHCP Interface: `delete interfaces ethernet eth0 address dhcp`
+* Set eth0's address to the WAN: `set interfaces ethernet eth0 address 10.0.17.113/14`
