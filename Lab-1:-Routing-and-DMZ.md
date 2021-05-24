@@ -24,6 +24,7 @@ These are my notes for Lab 1
 * Click Wired Connection 1
 * In the IPv4 Settings tab:
   * Switch "Method" to "Manual"
-  * 
-
+  * Add the Address, Netmask, and Gateway for rw01
+  * Add the DNS server below
+  * Save
 
