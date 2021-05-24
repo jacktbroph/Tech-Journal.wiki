@@ -47,6 +47,7 @@ These are my notes for Lab 1
   * Set to "Manual"
   * Add IP Address
   * Add Gateway
+  * Add DNS Server
   * Click "OK"
 
 ***
