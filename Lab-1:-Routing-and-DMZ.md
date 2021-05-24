@@ -20,6 +20,11 @@ These are my notes for Lab 1
 * Create User: `adduser jack`
 * Elevate to Sudo: `usermod -aG sudo jack`
 
+### CentOS:
+* Create User: `useradd jack`
+* Set Password: `passwd jack`
+
+
 ***
 # Setting static IP's:
 
