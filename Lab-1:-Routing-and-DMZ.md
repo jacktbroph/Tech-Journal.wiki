@@ -13,7 +13,7 @@ These are my notes for Lab 1
 ## Creating Sudo Users:
 
 #### xbuntu:
-* `adduser jack`
-* ``
+* Create User: `adduser jack`
+* Elevate to Sudo: `usermod -aG sudo jack`
 
 
