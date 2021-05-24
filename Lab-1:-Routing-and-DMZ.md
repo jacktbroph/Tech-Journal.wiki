@@ -69,3 +69,7 @@ These are my notes for Lab 1
   * `set nat source rule 10 outbound-interface eth0`
   * `set nat source rule 10 source address 172.16.50.0/29`
   * `set nat source rule 10 translation address masquerade`
+
+* Tell fw1 to Forward DNZ Requests from DMZ:
+  * `set service dns forwarding listen-address 172.16.50.2`
+  * `set service dns forwarding allow-from 172.16.50.0/29`
