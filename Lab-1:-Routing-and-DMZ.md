@@ -20,8 +20,10 @@ These are my notes for Lab 1
 ## Setting static IP's:
 
 #### xbuntu:
-* Click on Network tab in top right
+* Networks Tab > Edit Connections
 * Click Wired Connection 1
-* 
+* In the IPv4 Settings tab:
+  * Switch "Method" to "Manual"
+  * 
 
 
