@@ -37,6 +37,13 @@ These are my notes for Lab 1
   * Add the DNS server below
   * Save
 
+### CentOS:
+* Go to nmtui: `nmtui`
+* Edit a connection > choose network
+* Under IPv4 Configuration:
+  * Set to "Manual"
+  *
+
 ***
 # Vyos Configuration
 
