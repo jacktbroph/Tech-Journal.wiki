@@ -42,7 +42,9 @@ These are my notes for Lab 1
 * Edit a connection > choose network
 * Under IPv4 Configuration:
   * Set to "Manual"
-  *
+  * Add IP Address
+  * Add Gateway
+  * Click "OK"
 
 ***
 # Vyos Configuration
