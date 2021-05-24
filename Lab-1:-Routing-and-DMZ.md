@@ -7,11 +7,14 @@ These are my notes for Lab 1
 * `hostnamectl set-hostname rw01-jack`
 * `reboot` 
 
-### Vyos
+### Vyos:
 * `set system host-name fw01-jack`
 * DONT FORGET TO COMMIT AND SAVE!!!!
 * Exit to login prompt
 
+### CentOS: 
+* Enter nmtui: `nmtui`
+* Set System Hostnameto "web01-jack"
 
 ***
 # Creating Sudo Users:
