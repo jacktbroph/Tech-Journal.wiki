@@ -7,7 +7,7 @@ These are my notes for Lab 1
 
 #### xbuntu: 
 * `hostnamectl set-hostname rw01-jack`
-* reboot
+* `reboot`
 
 
 ## Creating Sudo Users:
