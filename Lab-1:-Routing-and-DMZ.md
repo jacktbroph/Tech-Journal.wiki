@@ -1,25 +1,23 @@
 These are my notes for Lab 1
 ***
 
-# Linux
+# Setting Hostnames:
 
-## Setting Hostnames:
-
-#### xbuntu: 
+### xbuntu: 
 * `hostnamectl set-hostname rw01-jack`
 * `reboot`
 
+***
+# Creating Sudo Users:
 
-## Creating Sudo Users:
-
-#### xbuntu:
+### xbuntu:
 * Create User: `adduser jack`
 * Elevate to Sudo: `usermod -aG sudo jack`
 
+***
+# Setting static IP's:
 
-## Setting static IP's:
-
-#### xbuntu:
+### xbuntu:
 * Networks Tab > Edit Connections
 * Click Wired Connection 1
 * In the IPv4 Settings tab:
