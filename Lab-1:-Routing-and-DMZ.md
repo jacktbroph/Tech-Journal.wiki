@@ -23,7 +23,7 @@ These are my notes for Lab 1
 ### CentOS:
 * Create User: `useradd jack`
 * Set Password: `passwd jack`
-
+* Elevate User: `usermod -aG wheel jack`
 
 ***
 # Setting static IP's:
