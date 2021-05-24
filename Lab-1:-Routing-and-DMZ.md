@@ -76,11 +76,20 @@ Tell fw1 to Forward DNZ Requests from DMZ:
 
 
 # Configuring Apache/httpd
+
 * Install Apache: `sudo yum install httpd`
 * Enable Apache: `sudo systemctl enable httpd`
 * Start Apache: `sudo systemctl start httpd`
 
 
-# Adding Ports to Web01 Firewall:
+# Adding Ports to Web01 Firewall
+
 * Add the port: `sudo firewall-cmd --add-port=80/tcp --permanent`
 * Reload the firewall: `sudo firewall-cmd --reload`
+
+
+# Setting up Rsyslog
+
+### Modify Conf File on log01:
+* In the /etc/rsyslog.conf file under BOTH UDP and TCP:
+  * Uncomment `$ModLoad imudp` and `UDPServerRun 514`
