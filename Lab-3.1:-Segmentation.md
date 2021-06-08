@@ -22,8 +22,11 @@ These are my notes for Lab 3.1
 * `set service dns forwarding allow-from 172.16.200.0/28`
 ***
 
-## Reconfigure web01 and fw01 to send to new log IP
+## Reconfigure web01 and fw01/fw-mgmt to send to new log IP
 
-#### FW01:
+#### FW01 and FW_MGMT:
 * `set system syslog host 172.16.200.10 facility authpriv level info`
 
+#### Web01:
+* Edit `/etc/rsyslog.d/sec350.conf`
+* Change current IP to log's new IP
