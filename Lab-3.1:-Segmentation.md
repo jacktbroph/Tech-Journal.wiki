@@ -14,7 +14,8 @@ These are my notes for Lab 3.1
 * `set service dns forwarding allow-from 172.16.56.0/24`
 
 
-## FW-MGMT | Setting rules
+## FW-MGMT | Setting Rules
 
-#### 
+#### Set NAT source rule 10
+*
 
