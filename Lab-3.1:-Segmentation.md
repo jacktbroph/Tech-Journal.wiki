@@ -16,9 +16,9 @@ These are my notes for Lab 3.1
 
 ## FW-MGMT | Setting Rules
 
-#### Set NAT source rule 10
-*
-
 #### Set DNS Forwarding:
 * `set service dns forwarding listen-address 172.16.200.2`
 * `set service dns forwarding allow-from 172.16.200.0/28`
+
+
+## Reconfigure web01 and fw01 to send to new log IP:
