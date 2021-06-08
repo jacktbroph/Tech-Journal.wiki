@@ -9,7 +9,7 @@ These are my notes for Lab 3.1
 * `set nat source rule 10 source address 172.16.150.0/24`
 * `set nat source rule 10 translation address masquerade`
 
-#### DNS Forwarding:
+#### Set DNS Forwarding for LAN:
 * `set service dns forwarding listen-address 172.16.150.2`
 * `set service dns forwarding allow-from 172.16.56.0/24`
 
