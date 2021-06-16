@@ -7,4 +7,5 @@
 
 ## DMZ-to-LAN Established Connections rule (rule 3):
 
-* 
+* `set firewall name DMZ-to-LAN rule 3 action accept`
+* `set firewall name DMZ-to-LAN rule 3 state established enable`
