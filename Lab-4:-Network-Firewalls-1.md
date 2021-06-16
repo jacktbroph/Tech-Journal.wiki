@@ -14,3 +14,5 @@
 
 * `set firewall name WAN-to-LAN rule 4 action accept`
 * `set firewall name WAN-to-LAN rule 4 state established enable`
+* `set zone-policy zone LAN from WAN firewall name WAN-to-LAN`
+* `set zone-policy zone WAN from LAN firewall name LAN-to-WAN`
