@@ -9,3 +9,7 @@
 
 * `set firewall name DMZ-to-LAN rule 3 action accept`
 * `set firewall name DMZ-to-LAN rule 3 state established enable`
+
+## Create LAN-to-WAN Firewall and Link to Zones:
+
+* 
