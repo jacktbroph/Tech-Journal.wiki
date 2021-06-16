@@ -12,4 +12,5 @@
 
 ## Create LAN-to-WAN Firewall and Link to Zones:
 
-* 
+* `set firewall name WAN-to-LAN rule 4 action accept`
+* `set firewall name WAN-to-LAN rule 4 state established enable`
