@@ -1,2 +1,6 @@
-## LAN-to-DMZ TCP/80 rule:
+## LAN-to-DMZ TCP/80 rule (rule 2):
 
+* `set firewall name LAN-to-DMZ rule 2 action accept`
+* `set firewall name LAN-to-DMZ rule 2 destination address 172.16.50.3`
+* `set firewall name LAN-to-DMZ rule 2 destination port 80`
+* `set firewall name LAN-to-DMZ rule 2 protocol tcp`
