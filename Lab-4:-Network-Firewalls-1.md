@@ -4,3 +4,7 @@
 * `set firewall name LAN-to-DMZ rule 2 destination address 172.16.50.3`
 * `set firewall name LAN-to-DMZ rule 2 destination port 80`
 * `set firewall name LAN-to-DMZ rule 2 protocol tcp`
+
+## DMZ-to-LAN Established Connections rule (rule 3):
+
+* 
