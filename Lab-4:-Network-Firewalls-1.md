@@ -40,4 +40,5 @@
 * `set firewall name MGMT-to-LAN rule 1 action accept`
 
 #### Set Zone-policy:
-* `
+* `set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN`
+* `set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT`
