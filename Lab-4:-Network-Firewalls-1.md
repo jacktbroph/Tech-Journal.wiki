@@ -20,5 +20,7 @@
 ## FW-MGMT Firewall Configuration:
 
 #### Set Interfaces to Zone Policy:
-* `set zone-policy zone LAN interface eth0
+* `set zone-policy zone LAN interface eth0`
+* `set zone-policy zone MGMT interface eth1`
+
 
