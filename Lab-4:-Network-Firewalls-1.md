@@ -24,6 +24,7 @@
 * `set zone-policy zone MGMT interface eth1`
 
 #### LAN-to-MGMT Rules:
+
 * `set firewall name LAN-to-MGMT rule 1 action accept`
 * `set firewall name LAN-to-MGMT rule 1 state established enable`
 * `set firewall name LAN-to-MGMT rule 10 action accept`
@@ -34,3 +35,9 @@
 * `set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.10`
 * `set firewall name LAN-to-MGMT rule 20 protocol icmp`
 
+#### MGMT-to-LAN Rules:
+
+* `set firewall name MGMT-to-LAN rule 1 action accept`
+
+#### Set Zone-policy:
+* `
