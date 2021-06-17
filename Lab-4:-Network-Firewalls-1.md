@@ -23,4 +23,8 @@
 * `set zone-policy zone LAN interface eth0`
 * `set zone-policy zone MGMT interface eth1`
 
+#### LAN-to-MGMT Rules:
+* `set firewall name LAN-to-MGMT rule 1 action accept`
+* `set firewall name LAN-to-MGMT rule 1 state established enable`
 
+* `set firewall name LAN-to-MGMT rule 10 
