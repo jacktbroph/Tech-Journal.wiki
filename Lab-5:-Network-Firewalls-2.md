@@ -5,3 +5,6 @@
 * In this new file, add these two lines:
   * `user.notice @172.16.200.10`
   * `authpriv.* @172.16.200.10`
+
+## Disallow Remote Root Login on Proxy01:
+* Edit the file `/etc/ssh/sshd_config`
