@@ -9,7 +9,7 @@
 ## Disallow Remote Root Login on Proxy01:
 * Edit the file `/etc/ssh/sshd_config`
 * Under the "Authentication" section:
-  * Uncomment `#PermitRootLogin` and replace the `yes` with `No`
+  * Uncomment `#PermitRootLogin` and replace the `yes` with `no`
 
 ## Create DMZ-to-WAN Rule to Allow Web01 to Update Network Time:
 * `set firewall name DMZ-to-WAN rule 10 action accept`
