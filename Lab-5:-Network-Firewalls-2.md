@@ -10,3 +10,6 @@
 * Edit the file `/etc/ssh/sshd_config`
 * Under the "Authentication" section:
   * Uncomment `#PermitRootLogin` and replace the `yes` with `No`
+
+REMEMBER TO ALLOW ESTABLISHED TRAFFIC FROM WAN TO DMZ WHEN MAKING TEMP HTTP RULE!!!!!!!!
+
