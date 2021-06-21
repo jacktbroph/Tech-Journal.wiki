@@ -11,5 +11,7 @@
 * Under the "Authentication" section:
   * Uncomment `#PermitRootLogin` and replace the `yes` with `No`
 
-REMEMBER TO ALLOW ESTABLISHED TRAFFIC FROM WAN TO DMZ WHEN MAKING TEMP HTTP RULE!!!!!!!!
+## Allow Established Traffic From WAN to DMZ:
+* `set firewall name WAN-to-DMZ rule 1 action accept`
+* `set firewall name WAN-to-DMZ rule 1 state established enable`
 
