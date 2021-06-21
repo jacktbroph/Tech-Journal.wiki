@@ -22,4 +22,7 @@
 * `set firewall name WAN-to-DMZ rule 1 state established enable`
 
 ## Create LAN-to-DMZ Rule to Allow Proxy:
-* 
+* `set firewall name LAN-to-DMZ rule 20 action accept`
+* `set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.4`
+* `set firewall name LAN-to-DMZ rule 20 destination port 3128`
+* `set firewall name LAN-to-DMZ rule 20 protocol tcp`
