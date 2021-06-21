@@ -8,3 +8,5 @@
 
 ## Disallow Remote Root Login on Proxy01:
 * Edit the file `/etc/ssh/sshd_config`
+* Under the "Authentication" section:
+  * Uncomment `#PermitRootLogin` and replace the `yes` with `No`
