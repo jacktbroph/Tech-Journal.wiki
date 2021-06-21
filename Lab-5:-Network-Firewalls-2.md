@@ -4,4 +4,4 @@
 * Create file `/etc/rsyslog.d/sec350.conf`
 * In this new file, add these two lines:
   * `user.notice @172.16.200.10`
-  * `authpriv.*  @172.16.200.10`
+  * `authpriv.* @172.16.200.10`
