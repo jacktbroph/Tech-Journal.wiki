@@ -21,3 +21,5 @@
 * `set firewall name WAN-to-DMZ rule 1 action accept`
 * `set firewall name WAN-to-DMZ rule 1 state established enable`
 
+## Create LAN-to-DMZ Rule to Allow Proxy:
+* 
