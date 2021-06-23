@@ -19,7 +19,7 @@
 * `set firewall name LAN-to-DMZ rule 4 protocol udp`
 * `set firewall name LAN-to-DMZ rule 4 source address 172.16.200.11`
 
-## Change IP's in rsyslog config file to mgmt01's IP:
+## Change IP's in rsyslog config file to log01's hostname:
 * On web01, edit the file `/etc/rsyslog.d/sec350.conf`
-  * Change the IP addresses to `172.16.200.11`
+  * Change the IP addresses to `log01-jack.sec350.local`
 * Restart rsyslog service
