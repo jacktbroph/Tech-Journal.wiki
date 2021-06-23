@@ -9,4 +9,8 @@
 
 ## Create fw01-jack DMZ-to-LAN rule to allow destination udp 53 for mgmt01:
 * `set firewall name DMZ-to-LAN rule 4 action accept`
-* `set firewall name DMZ-to-LAN rule 4
+* `set firewall name DMZ-to-LAN rule 4 destination address 172.16.200.11`
+* `set firewall name DMZ-to-LAN rule 4 destination port 53`
+* `set firewall name DMZ-to-LAN rule 4 protocol udp`
+
+## Create fw01-jack LAN-to-DMZ rule to allow source udp 53 for mgmt01
