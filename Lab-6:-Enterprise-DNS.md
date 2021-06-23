@@ -21,3 +21,4 @@
 
 ## Change IP's in rsyslog config file to mgmt01's IP:
 * On web01, edit the file `/etc/rsyslog.d/sec350.conf`
+* Change the IP addresses to `172.16.200.11`
