@@ -20,4 +20,5 @@ These are my notes for Week 1
 
 ### Set testuser's password inactive:
 * `chage --inactive 0 testuser`
+* check with `chage -l testuser`
 
