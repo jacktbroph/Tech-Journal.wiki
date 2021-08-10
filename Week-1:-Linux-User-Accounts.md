@@ -3,6 +3,7 @@ These are my notes for Week 1
 
 ### Make home directory private:
 * `chmod 700 /home/testuser/`
+* Check with `ls -ld /home/testuser`
 
 ### Set Password reset values:
 * Edit desired values in the file `/etc/login.defs`
@@ -17,6 +18,6 @@ These are my notes for Week 1
   * Uncomment
   * Change the value to `0`
 
-### Set testuser's password inactive
-
+### Set testuser's password inactive:
 * `chage --inactive 0 testuser`
+
