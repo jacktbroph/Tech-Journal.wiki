@@ -13,4 +13,7 @@ These are my notes for Week 1
 * For the `SHELL` line:
   * Change `SH` to `BASH`
 * Uncomment the `SKEL` line
+* For the `INACTIVE` line:
+  * Uncomment
+  * Change the value to `0`
 
