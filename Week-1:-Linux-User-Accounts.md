@@ -2,12 +2,15 @@ These are my notes for Week 1
 ***
 
 ### Make home directory private:
-
 * `chmod 700 /home/testuser/`
 
 ### Set Password reset values:
-
-* Edit vlaues in the file `/etc/login.defs`
+* Edit desired values in the file `/etc/login.defs`
 * Reboot
 
-###
+### Define Shell and Skel directory:
+* Edit the file `/etc/default/useradd`
+* For the `SHELL` line:
+  * Change `SH` to `BASH`
+* Uncomment the `SKEL` line
+
