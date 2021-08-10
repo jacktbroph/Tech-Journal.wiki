@@ -17,3 +17,6 @@ These are my notes for Week 1
   * Uncomment
   * Change the value to `0`
 
+### Set testuser's password inactive
+
+* `chage --inactive 0 testuser`
