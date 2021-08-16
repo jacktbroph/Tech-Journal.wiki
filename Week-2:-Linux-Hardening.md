@@ -5,4 +5,4 @@ These are my notes for Week 2
 * `visudo`
 
 ### File Locations:
-* Jail.conf: `/etc/fail2ban/jail.conf
+* Jail.conf: `/etc/fail2ban/jail.conf`
