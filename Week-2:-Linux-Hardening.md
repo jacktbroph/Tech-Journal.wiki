@@ -6,3 +6,4 @@ These are my notes for Week 2
 
 ### File Locations:
 * Jail.conf: `/etc/fail2ban/jail.conf`
+* Fail2ban: `/etc/default/fail2ban`
