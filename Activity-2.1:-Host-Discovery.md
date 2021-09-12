@@ -1,2 +1,25 @@
 # Notes
 
+***NOTE*** 
+This was a group project. I did my own submissions for the assignment but I do NOT take full credit for the code below, as my group did it together. Other credit goes to Aaron Degrave and Nicholas Martel.
+
+### Source Code for Ping:
+```
+#/bin/bash
+
+for i in `seq 2 50`
+do
+ping -c1 10.0.5.$i | grep "64 bytes"
+done
+```
+
+### Source Code for fping:
+```
+#/bin/bash
+
+for i in `seq 2 50`
+do
+fping -c1 10.0.5.$i | grep "64 bytes"
+done
+```
+
