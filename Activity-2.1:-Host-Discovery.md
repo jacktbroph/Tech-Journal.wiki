@@ -23,3 +23,12 @@ fping -c1 10.0.5.$i | grep "64 bytes"
 done
 ```
 
+### Source Code for NMAP:
+```
+#/bin/bash
+
+for i in `seq 2 50`
+do
+namp -sn 10.0.5.$i -oG - | awk '$4=="Status:" && $5=="Up" {print $2, $3}'
+done
+```
