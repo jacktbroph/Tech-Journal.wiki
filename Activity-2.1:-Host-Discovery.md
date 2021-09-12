@@ -1,7 +1,7 @@
 # Notes
 
 ***NOTE*** 
-This was a group project. I did my own submissions for the assignment but I do NOT take full credit for the code below, as my group did it together. Other credit goes to Aaron Degrave and Nicholas Martel.
+This was a group project. I did my own submissions for the assignment but I do NOT take full credit for the code below, as my group did it together. Other credit goes to Aaron Degrave and Nicholas Martel who were my groupmates for this assignment.
 
 ### Source Code for Ping:
 ```
