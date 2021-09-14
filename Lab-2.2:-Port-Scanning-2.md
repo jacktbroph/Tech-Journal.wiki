@@ -14,3 +14,10 @@
 * Find the GUID for "High Performance" and enter the following command:
   * `powercfg /setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`
 
+### NMAP Techniques:
+
+##### NMAP Scan Against a Specific Port:
+* `sudo nmap ip_address -p 443`
+
+##### NMAP Scan Against a Range of Ports:
+* `sudo nmap ip_address -p 1-6000`
