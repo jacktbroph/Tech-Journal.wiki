@@ -1,0 +1,9 @@
+This is the page for my SEC-335 reflections.
+***
+
+### Week 1
+* [[Activity 1.2: Host Discovery Reflection]]
+
+### Week 2:
+* [[Lab 2.2: Port Scanning 2 Reflection]]
+
