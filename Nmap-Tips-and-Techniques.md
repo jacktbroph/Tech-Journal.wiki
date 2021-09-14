@@ -9,4 +9,7 @@ This is my page for useful tips and techniques for nmap. I will update this page
 
 ### NMAP Flags:
 
+* Service and Version Detection: `sudo nmap ip_address -sV`
+* OS Detection: `sudo nmap ip_address -A`
 * 
+ 
