@@ -1,6 +1,6 @@
 This is my page for useful tips and techniques for Nmap. I will update this page as the semester goes on.
 ***
-Here is the link to the official Nmap documentation page: https://nmap.org/book/man.html
+Here is a link to the official Nmap documentation page: https://nmap.org/book/man.html
 
 ### Nmap Port Scans:
 
