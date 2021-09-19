@@ -6,4 +6,4 @@ This my my page for my xubuntu configuration
 
 ## Set Hostname:
 * `hostnamectl set-hostname rw01-jack`
-* `reboot`
+* reboot
