@@ -17,7 +17,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
   * Add DNS Server
   * Click "OK"
 
-### Set Hostname: 
+## Set Hostname: 
 * Enter nmtui: `nmtui`
 * Set System Hostname to "web01-jack"
 * reboot
