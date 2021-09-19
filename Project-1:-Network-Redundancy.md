@@ -7,7 +7,7 @@
 
 ### Configuring Interfaces:
 * Delete DHCP Interface: `delete interfaces ethernet eth0 address dhcp` (do this for eth1 as well!)
-* Set the Interface's address: `set interfaces ethernet eth0 address 10.0.17.113/24`
+* Set the Interface's address: `set interfaces ethernet eth0 address 10.0.17.18/24`
 * Set Interface Description: `set interfaces ethernet eth0 description SEC440-WAN`
 * Do this for the LAN(eth1) as well
 
