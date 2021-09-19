@@ -3,7 +3,7 @@ This is my page for Project 1: Network Redundancy
 
 ## Configuration Pages:
 * [[Vyos Configuration]]
-* [[CentOS Configuration]]
+* [[Web01 Configuration]]
 * [[Xubuntu Configuration]]
 
 ## Project Reflection
