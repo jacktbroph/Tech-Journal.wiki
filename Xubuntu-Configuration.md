@@ -1,4 +1,4 @@
-This my my page for my xubuntu configuration
+This my my page for my xubuntu configuration. This configuration will be used for both xubuntu-wan as well as xubuntu-lan with the exception of having different IP addresses.
 
 ## Create New Sudo User:
 * Create User: `adduser jack`
