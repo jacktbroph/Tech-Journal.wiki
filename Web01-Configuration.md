@@ -6,3 +6,18 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Create User: `useradd jack`
 * Set Password: `passwd jack`
 * Elevate User: `usermod -aG wheel jack`
+
+## Configure Routing:
+* Go to nmtui: `sudo nmtui`
+* Edit a connection > choose network
+* Under IPv4 Configuration:
+  * Set to "Manual"
+  * Add IP Address
+  * Add Gateway
+  * Add DNS Server
+  * Click "OK"
+
+### Set Hostname: 
+* Enter nmtui: `nmtui`
+* Set System Hostname to "web01-jack"
+* reboot
