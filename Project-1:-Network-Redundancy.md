@@ -1,6 +1,9 @@
 # Vyos Configuration
 
-
+### Vyos:
+* `set system host-name vyos01-jack`
+* DONT FORGET TO COMMIT AND SAVE!!!!
+* Exit to login prompt
 
 
 ### Configuring Interfaces:
