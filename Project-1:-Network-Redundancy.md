@@ -1,10 +1,9 @@
 # Vyos Configuration
 
-### Vyos:
+### Set Hostname:
 * `set system host-name vyos01-jack`
 * DONT FORGET TO COMMIT AND SAVE!!!!
 * Exit to login prompt
-
 
 ### Configuring Interfaces:
 * Delete DHCP Interface: `delete interfaces ethernet eth0 address dhcp` (do this for eth1 as well!)
