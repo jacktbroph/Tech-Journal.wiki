@@ -1,11 +1,15 @@
 This is my page for Project 1: Network Redundancy
+***
 
+## Configuration Pages
+This will include the pages for my network and user configurations for the various VM's
 
-## Configuration Pages:
 * [[Vyos Configuration]]
 * [[Web01 Configuration]]
 * [[Xubuntu Configuration]]
 
+***
 ## Project Reflection
+This will include the page for my reflections for this project
 
 * [[Project 1 Reflection]]
