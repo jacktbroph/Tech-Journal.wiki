@@ -9,9 +9,9 @@ This will include the pages for my network and user configurations for the vario
 * [[Xubuntu Configuration]]
 
 ## VRRP Setup:
-
+*Do in order*
 * [[VRRP Vyos01]]
-* [[VRRP Vyos02]]
+* [[VRRP Vyos Setup]]
 
 ***
 ## Project Reflection
