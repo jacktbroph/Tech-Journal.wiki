@@ -8,6 +8,11 @@ This will include the pages for my network and user configurations for the vario
 * [[Web01 Configuration]]
 * [[Xubuntu Configuration]]
 
+## VRRP Setup:
+
+* [[VRRP Vyos01]]
+* [[VRRP Vyos02]]
+
 ***
 ## Project Reflection
 This will include the page for my reflections for this project
