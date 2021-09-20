@@ -10,7 +10,6 @@ This will include the pages for my network and user configurations for the vario
 
 ## VRRP Setup:
 *Do in order*
-* [[VRRP Vyos01]]
 * [[VRRP Vyos Setup]]
 
 ***
