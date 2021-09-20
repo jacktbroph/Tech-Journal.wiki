@@ -8,12 +8,12 @@ This will include the pages for my network and user configurations for the vario
 * [[Web01 Configuration]]
 * [[Xubuntu Configuration]]
 
-## VRRP Setup:
+## VRRP Setup
 *Do in order*
 * [[VRRP Vyos Setup]]
 
 
-## Port Forwarding to Web0:
+## Port Forwarding to Web0
 * [[Port Forwarding Configuration]]
 
 
