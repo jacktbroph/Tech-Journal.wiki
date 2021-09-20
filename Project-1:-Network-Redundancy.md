@@ -12,6 +12,10 @@ This will include the pages for my network and user configurations for the vario
 *Do in order*
 * [[VRRP Vyos Setup]]
 
+
+
+
+
 ***
 ## Project Reflection
 This will include the page for my reflections for this project
