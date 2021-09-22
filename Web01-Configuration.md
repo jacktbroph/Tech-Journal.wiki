@@ -22,3 +22,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Set System Hostname to "web01-jack"
 * reboot
 
+## MFA Setup:
+Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
+
+*
