@@ -1,12 +1,12 @@
 This is my configuration page for web01.
 
 DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
-
+***
 # Create New Elevated User:
 * Create User: `useradd jack`
 * Set Password: `passwd jack`
 * Elevate User: `usermod -aG wheel jack`
-
+***
 # Configure Routing:
 * Go to nmtui: `sudo nmtui`
 * Edit a connection > choose network
@@ -16,23 +16,22 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
   * Add Gateway
   * Add DNS Server
   * Click "OK"
-
+***
 # Set Hostname: 
 * Enter nmtui: `nmtui`
 * Set System Hostname to "web01-jack"
 * reboot
-
+***
 # Disallow Remote Root Login:
 * Edit the SSH Config File: `/etc/ssh/sshd_config`
 * Uncomment the line `PermitRootLogin` and set its value to `no`
-
+***
 # Allow SSH and HTTP Ports Through the Web01 Firewall:
 * Allow TCP: `sudo firewall-cmd --add-port=80/tcp --permanent`
 * Allow SSH: `sudo firewall-cmd --add-port=22/tcp --permanent`
 * Reload the firewall: `sudo firewall-cmd --reload`
-
+***
 # MFA Setup:
-Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
 ### Install Google Authenticator:
 * Install EPEL Package: `sudo yum install -y epel-release`
@@ -51,3 +50,5 @@ Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
   * `auth     required     pam_google_authenticator.so secret=${HOME}/.ssh/google_authenticator`
 * Restart the SSH Service: `sudo systemctl restart sshd`
 
+#### Source: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
+***
