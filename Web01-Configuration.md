@@ -44,5 +44,5 @@ Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 * Edit the PAM Rule File: `/etc/pam.d/ssh`
 * Add the following Line:
   * `auth     required     pam_google_authenticator.so secret=${HOME}/.ssh/google_authenticator`
-
+* Restart the SSH Service: `sudo systemctl restart sshd`
 
