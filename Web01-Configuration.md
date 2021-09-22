@@ -43,12 +43,11 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Save the emergency scratch code somewhere save!
 
 ### Configure SSH to Use Google Authenticator:
-* Edit the SSH Config File: `/etc/ssh/sshd_config`
-* Uncomment and set the values of the lines `ChallengeResponseAuthentication` and `UsePAM` to `yes`
-* Edit the PAM Rule File: `/etc/pam.d/ssh`
-* Add the following Line:
-  * `auth     required     pam_google_authenticator.so secret=${HOME}/.ssh/google_authenticator`
-* Restart the SSH Service: `sudo systemctl restart sshd`
+* Edit the SSH Config file: `/etc/ssh/sshd_config`
+* Uncomment and set values of the lines `ChallengeResponseAuthentication` and `UsePAM` to `yes`
+* Edit the PAM Rule file: `/etc/pam.d/ssh`
+  * Add the following line: `auth     required     pam_google_authenticator.so secret=${HOME}/.ssh/google_authenticator`
+* Restart the SSH service: `sudo systemctl restart sshd`
 
 #### Source: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 ***
