@@ -25,4 +25,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 ## MFA Setup:
 Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
+* Install EPEL Package: `sudo yum install -y epel-release`
+* Install Google Authenticator: `sudo yum install -y google-authenticator qrencode qrencode-libs`
 *
+
