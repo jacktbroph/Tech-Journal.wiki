@@ -29,6 +29,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 # Allow SSH and HTTP Ports Through the Web01 Firewall:
 * Allow TCP: `sudo firewall-cmd --add-port=80/tcp --permanent`
 * Allow SSH: `sudo firewall-cmd --add-port=22/tcp --permanent`
+* Reload the firewall: `sudo firewall-cmd --reload`
 
 # MFA Setup:
 Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
