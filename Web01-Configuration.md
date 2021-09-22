@@ -2,12 +2,12 @@ This is my configuration page for web01.
 
 DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 
-## Create New Elevated User:
+# Create New Elevated User:
 * Create User: `useradd jack`
 * Set Password: `passwd jack`
 * Elevate User: `usermod -aG wheel jack`
 
-## Configure Routing:
+# Configure Routing:
 * Go to nmtui: `sudo nmtui`
 * Edit a connection > choose network
 * Under IPv4 Configuration:
@@ -17,20 +17,22 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
   * Add DNS Server
   * Click "OK"
 
-## Set Hostname: 
+# Set Hostname: 
 * Enter nmtui: `nmtui`
 * Set System Hostname to "web01-jack"
 * reboot
 
-## MFA Setup:
+# MFA Setup:
 Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
+### Install Google Authenticator:
 * Install EPEL Package: `sudo yum install -y epel-release`
 * Install Google Authenticator: `sudo yum install -y google-authenticator qrencode qrencode-libs`
-* Run Google Authenticator to Generate Key/QR code
-  * Run it to save the private key in a specified directory: `google-authenticator -s ~/.ssh/google_authenticator`
-  * A QR code will appear. Scan it with the Google Authenticator app.
-  * Save the emergency scratch code somewhere save!
-  *
+
+### Run Google Authenticator:
+* Run it to save the private key in a specified directory: `google-authenticator -s ~/.ssh/google_authenticator`
+* A QR code will appear. Scan it with the Google Authenticator app.
+* Save the emergency scratch code somewhere save!
+ 
   
 
