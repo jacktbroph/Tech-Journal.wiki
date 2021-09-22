@@ -36,7 +36,7 @@ Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
 ### Configure SSH to Use Google Authenticator:
 * Edit the SSH Config File: `/etc/ssh/sshd_config`
-* Uncomment and set the values of these lines:
+* Uncomment and set the values of these lines to the following:
   * `ChallengeResponseAuthentication yes`
   * `UsePAM yes`
 
