@@ -27,5 +27,10 @@ Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
 * Install EPEL Package: `sudo yum install -y epel-release`
 * Install Google Authenticator: `sudo yum install -y google-authenticator qrencode qrencode-libs`
-*
+* Run Google Authenticator to Generate Key/QR code
+  * Run it to save the private key in a specified directory: `google-authenticator -s ~/.ssh/google_authenticator`
+  * A QR code will appear. Scan it with the Google Authenticator app.
+  * Save the emergency scratch code somewhere save!
+  *
+  
 
