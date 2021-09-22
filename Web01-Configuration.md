@@ -33,6 +33,11 @@ Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 * Run it to save the private key in a specified directory: `google-authenticator -s ~/.ssh/google_authenticator`
 * A QR code will appear. Scan it with the Google Authenticator app.
 * Save the emergency scratch code somewhere save!
- 
-  
+
+### Configure SSH to Use Google Authenticator:
+* Edit the SSH Config File: `/etc/ssh/sshd_config`
+* Uncomment and set the values of these lines:
+  * `ChallengeResponseAuthentication yes`
+  * `UsePAM yes`
+
 
