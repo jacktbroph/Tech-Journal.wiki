@@ -21,3 +21,4 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Enter nmtui: `nmtui`
 * Set System Hostname to "web01-jack"
 * reboot
+
