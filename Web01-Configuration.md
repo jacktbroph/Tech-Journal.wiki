@@ -22,6 +22,10 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Set System Hostname to "web01-jack"
 * reboot
 
+# Disallow Remote Root Login:
+* Edit the SSH Config File: `/etc/ssh/sshd_config`
+* Uncomment the line `PermitRootLogin` and set its vaule to `no`
+
 # MFA Setup:
 Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
