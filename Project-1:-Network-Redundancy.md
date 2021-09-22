@@ -1,6 +1,6 @@
 This is my page for Project 1: Network Redundancy
 ***
-MFA Link: https://www.linuxbabe.com/ubuntu/two-factor-authentication-ssh-key-ubuntu
+MFA Link: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 
 ## Configuration Pages
 This will include the pages for my network and user configurations for the various VM's
