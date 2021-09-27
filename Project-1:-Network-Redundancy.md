@@ -11,6 +11,7 @@ This will include the pages for my network and user configurations for the vario
 ## VRRP Setup
 *DO IN ORDER*
 * [[VRRP Vyos Setup]]
+* [[VRRP web01 Setup]]
 
 
 ## Port Forwarding to Web01
