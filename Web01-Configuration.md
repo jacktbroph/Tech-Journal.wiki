@@ -51,5 +51,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 
 My ssh_config File: [ssh_config](https://github.com/jacktbroph/Tech-Journal/blob/7947149f1b6e1b236756b3419cb040d56d4e96ea/SEC440/web01/sshd_config)
 
+My pam.d/sshd File: [sshd](https://github.com/jacktbroph/Tech-Journal/blob/7947149f1b6e1b236756b3419cb040d56d4e96ea/SEC440/web01/sshd)
+
 #### Source: https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel
 ***
