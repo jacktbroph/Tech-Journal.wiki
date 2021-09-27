@@ -20,3 +20,4 @@ This my my page for my xubuntu configuration. This configuration will be used fo
 
 ## Set Up arp:
 * Install net tools: `sudo apt install net-tools`
+* Use arp: `arp -a`
