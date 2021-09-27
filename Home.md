@@ -12,5 +12,6 @@
 * [[SEC-440]]
 * [[SYS-265]]
 
-# GitHub Resources:
+***
+## GitHub Resources:
 * [[Resources]]
