@@ -45,7 +45,7 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 ### Configure SSH to Use Google Authenticator:
 * Edit the SSH Config file: `/etc/ssh/sshd_config`
 * Uncomment and set values of the lines `ChallengeResponseAuthentication` and `UsePAM` to `yes`
-* Edit the PAM Rule file: `/etc/pam.d/ssh`
+* Edit the PAM Rule file: `/etc/pam.d/sshd`
   * Add the following line: `auth     required     pam_google_authenticator.so secret=${HOME}/.ssh/google_authenticator`
 * Restart the SSH service: `sudo systemctl restart sshd`
 
