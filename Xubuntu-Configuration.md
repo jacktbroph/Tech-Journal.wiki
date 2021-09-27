@@ -16,4 +16,7 @@ This my my page for my xubuntu configuration. This configuration will be used fo
   * Add the Address, Netmask, and Gateway for xubuntu
   * Add the DNS server below
   * Save
+***
 
+## Set Up arp:
+* Install net tools: `sudo apt install net-tools`
