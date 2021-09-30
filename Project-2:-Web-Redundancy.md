@@ -1,4 +1,4 @@
-This is my page for Project 1: Network Redundancy
+This is my page for Project 2: Web Redundancy
 ***
 
 ## Configuration Pages
@@ -8,14 +8,7 @@ This will include the pages for my network and user configurations for the vario
 * [[Web01 Configuration]]
 * [[Xubuntu Configuration]]
 
-## VRRP Setup
-*DO IN ORDER*
-* [[VRRP Vyos Setup]]
-* [[VRRP web01 Setup]]
 
-
-## Port Forwarding to Web01
-* [[Port Forwarding Configuration]]
 
 
 
