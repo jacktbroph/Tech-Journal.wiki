@@ -1,4 +1,4 @@
-This is my configuration page for web01.
+This is my configuration page for web02.
 
 DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 ***
