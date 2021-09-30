@@ -31,6 +31,11 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 * Allow SSH: `sudo firewall-cmd --add-port=22/tcp --permanent`
 * Reload the firewall: `sudo firewall-cmd --reload`
 ***
+
+# Create Custom Apache Welcome Page:
+* Delete default welcome page: `sudo rm /etc/httpd/conf.d/welcome.conf`
+
+
 # MFA Setup:
 
 ### Install Google Authenticator:
