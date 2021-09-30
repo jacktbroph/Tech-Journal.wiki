@@ -34,7 +34,9 @@ DONT FORGET TO MAKE SURE THAT THE NETWORK INTERFACE IN SET TO LAN!!!!
 
 # Create Custom Apache Welcome Page:
 * Delete default welcome page: `sudo rm /etc/httpd/conf.d/welcome.conf`
-* Create a new file in the html directory named index.html: `sudo nano /var/www/html/index.html`
+* Create a new html file: `sudo nano /var/www/html/index.html`
+* In this file, add the following lines from the below link:
+  * My index.html file: 
 
 ***
 # MFA Setup:
