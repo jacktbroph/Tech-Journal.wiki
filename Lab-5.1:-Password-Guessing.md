@@ -10,3 +10,6 @@
 * `medusa -h 10.0.5.20 -u dpaden -P devin_pass.txt -M http`
 
 ## Issues:
+
+## Reflection:
+Link to my Reflection: [Lab 5.1 Reflection](https://github.com/jacktbroph/Tech-Journal/wiki/Lab-5.1:-Password-Guessing-Reflection)
