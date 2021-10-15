@@ -8,5 +8,5 @@ Source: https://www.centlinux.com/2018/08/keepalived-configure-floating-ip-cento
   * `cd /etc/keepalived/`
   * `mv keepalived.conf keepalived.conf.org`
   * `nano keepalived.conf`
-* Here are links to my Web01/Web02 keepalived conf files: fw3efwefwefewfwefwefwefewfw
-  * 
+  * Here are links to my Web01/Web02 keepalived.conf files: fw3efwefwefewfwefwefwefewfw
+* Enable/start the keepalived service: `systemctl start keepalived ; systemctl enable keepalived`
