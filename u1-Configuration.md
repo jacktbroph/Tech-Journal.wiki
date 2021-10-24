@@ -1,4 +1,4 @@
-This my my page for my u1 configuration.
+This the page for my u1 configuration.
 
 ## Create New Sudo User:
 * Create User: `adduser jack`
