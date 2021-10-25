@@ -11,8 +11,8 @@ This the page for my u(1-3) configuration.
 ## Configure Routing:
 * Edit the network configuration file: `sudo nano /etc/netplan/00-installer-config.yaml`
 * Here is a link to my configuration files. Set them accordingly
-  * u1
-  * u2
-  * u3
+  * [u1 Network Config File](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u1/00-installer-config.yaml)
+  * [u2 Network Config File](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u2/00-installer-config.yaml)
+  * [u3 Network Config File](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u3/00-installer-config.yaml)
 * Apply the settings: `sudo netplan apply`
 ***
