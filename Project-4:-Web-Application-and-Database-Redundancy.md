@@ -15,7 +15,7 @@ On u1, 2, and 3:
 * Configure Security: `sudo mysql_secure_installation`
 
 
-## Setting up MariaDB Redundancy:
+## Setting up MariaDB Redundancy with Galera:
 
 #### Configure Galera Nodes:
 
@@ -30,6 +30,11 @@ On u1, 2, and 3:
 On u1, u2, and u3:
 * sudo ufw allow 3306,4567,4568,4444/tcp
 * sudo ufw allow 4567/udp
+* sudo ufw allow enable
+
+#### Start the Cluster:
+
+* sudo systemctl stop mysql
 
 
 
