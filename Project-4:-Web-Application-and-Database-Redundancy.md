@@ -19,18 +19,11 @@ On u1, 2, and 3:
 
 #### Configure Galera Nodes:
 
-* Create a galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
+* Create a Galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
 * Below is a link to my Galera config files for u1-3, configure accordingly making u1 the first node:
   * u1 Galera config
   * u2 Galera config
   * u3 Galera config
-
-#### Allow MySQL and Galera Through Firewall:
-
-On u1, u2, and u3:
-* sudo ufw allow 3306,4567,4568,4444/tcp
-* sudo ufw allow 4567/udp
-* sudo ufw allow enable
 
 #### Start the Cluster:
 
