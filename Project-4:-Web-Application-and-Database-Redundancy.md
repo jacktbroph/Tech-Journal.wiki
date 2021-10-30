@@ -20,8 +20,11 @@ On u1, 2, and 3:
 #### Configure first Node on u1:
 
 * Create a galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
-* Below is a link to my Galera config file, configure accordingly:
+* Below is a link to my Galera config files for u1-3, configure accordingly making u1 the first node:
   * u1 Galera config
+  * u2 Galera config
+  * u3 Galera config
+
 
 
 
