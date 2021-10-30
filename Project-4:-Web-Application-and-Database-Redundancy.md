@@ -37,6 +37,7 @@ On u1, u2, and u3:
 * Stop the MySQL service on all three machines: `sudo systemctl stop mysql`
 * Bring up the first node (u1): sudo galera_new_cluster
 * Bring up the second node: `sudo systemctl start mysql`
+* Bring up the third node: `sudo systemctl start mysql`
 
 
 
