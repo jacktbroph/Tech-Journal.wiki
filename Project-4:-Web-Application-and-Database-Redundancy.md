@@ -7,8 +7,12 @@ This will include the pages for my network and user configurations for the vario
 * [[u(1, 2, and 3) Configuration]]
 
 ***
+
 ## Setting up Database Redundancy:
 * [[MariaDB Database Redundancy]]
 
 ## Configuring Virtual IP for the Database Cluster:
 * [[Database Virtual IP Configuration]]
+
+***
+
