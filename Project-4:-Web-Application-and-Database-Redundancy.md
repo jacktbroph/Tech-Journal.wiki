@@ -34,9 +34,9 @@ On u1, u2, and u3:
 
 #### Start the Cluster:
 
-* sudo systemctl stop mysql
+* Stop the MySQL service on all three machines: `sudo systemctl stop mysql`
 
-
+* Bring up the first node: 
 
 
 
