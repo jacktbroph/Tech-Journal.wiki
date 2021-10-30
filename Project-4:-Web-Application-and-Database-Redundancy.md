@@ -15,7 +15,7 @@ On u1, 2, and 3:
 * Configure Security: `sudo mysql_secure_installation`
 
 
-## Setting up MariaDB Redundancy with Galera:
+## Setting up MariaDB Database Redundancy with Galera:
 
 #### Configure Galera Nodes:
 
