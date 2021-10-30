@@ -17,7 +17,7 @@ On u1, 2, and 3:
 
 ## Setting up MariaDB Redundancy:
 
-#### Configure first Node on u1:
+#### Configure Galera Nodes:
 
 * Create a galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
 * Below is a link to my Galera config files for u1-3, configure accordingly making u1 the first node:
@@ -25,6 +25,9 @@ On u1, 2, and 3:
   * u2 Galera config
   * u3 Galera config
 
+#### Allow MySQL and Galera Through Firewall:
 
+On u1, u2, and u3:
+* sudo firewall-cmd 
 
 
