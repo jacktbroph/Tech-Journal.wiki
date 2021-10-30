@@ -8,4 +8,4 @@ On u1-3:
   * u1 keepalived conf
   * u2 keepalived conf
   * u3 keepalived conf
-
+* My Virtual IP is: `10.0.5.247`
