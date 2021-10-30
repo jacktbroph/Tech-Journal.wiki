@@ -28,6 +28,10 @@ On u1, 2, and 3:
 #### Allow MySQL and Galera Through Firewall:
 
 On u1, u2, and u3:
-* sudo firewall-cmd 
+* sudo ufw allow 3306,4567,4568,4444/tcp
+* sudo ufw allow 4567/udp
+
+
+
 
 
