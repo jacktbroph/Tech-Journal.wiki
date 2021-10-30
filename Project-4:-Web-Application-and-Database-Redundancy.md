@@ -17,8 +17,11 @@ On u1, 2, and 3:
 
 ## Setting up MariaDB Redundancy:
 
-#### Configure first Node:
+#### Configure first Node on u1:
 
-Create a configuration file on u1:
-* `sudo nano /etc/mysql/conf.d/galera.cnf`
+* Create a galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
+* Below is a link to my Galera config file, configure accordingly:
+  * u1 Galera config
+
+
 
