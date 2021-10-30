@@ -13,4 +13,12 @@ This will include the pages for my network and user configurations for the vario
 On u1, 2, and 3:
 * Install MariaDB Servers: `sudo apt install mariadb-server`
 * Configure Security: `sudo mysql_secure_installation`
-* Create User: `
+
+
+## Setting up MariaDB Redundancy:
+
+#### Configure first Node:
+
+Create a configuration file on u1:
+* `sudo nano /etc/mysql/conf.d/galera.cnf`
+
