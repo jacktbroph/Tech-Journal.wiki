@@ -4,4 +4,8 @@
 On u1-3: 
 * Install keepalived: `sudo apt-get install keepalived`
 * Create a configuration file: `sudo nano /etc/keepalived/keepalived.conf`
+* Below are links to my config files, set them accordingly:
+  * u1 keepalived conf
+  * u2 keepalived conf
+  * u3 keepalived conf
 
