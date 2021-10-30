@@ -13,9 +13,9 @@ Reference: https://www.digitalocean.com/community/tutorials/how-to-configure-a-g
 
 * Create a Galera configuration file: `sudo nano /etc/mysql/conf.d/galera.cnf`
 * Below are links to my Galera config files for u1-3, configure accordingly making u1 the first node:
-  * u1 Galera config
-  * u2 Galera config
-  * u3 Galera config
+  * [u1 Galera conf file](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u1/galera.cnf)
+  * [u2 Galera conf file](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u2/galera.cnf)
+  * [u3 Galera conf file](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u3/galera.cnf)
 
 ## Start the Cluster:
 
