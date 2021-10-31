@@ -5,3 +5,8 @@
   * Security Group is `launch-wizard-1`
   * Create a keypair
     * Keypair is named `aws-sec440-jack`
+
+* Launch the instance:
+  * chmod 400 /home/jack/aws-sec440-jack.pem
+  * sudo ssh -i /home/jack/aws-sec440-jack.pem ubuntu@ec2-54-92-220-194.compute-1.amazonaws.com
+
