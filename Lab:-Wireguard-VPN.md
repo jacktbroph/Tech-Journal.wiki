@@ -17,4 +17,6 @@
 On both ubuntu peer and xubuntu-lan:
 * Install Wireguard: `sudo apt install wireguard`
 
-* Create keypair 
+* Create keypair:
+  * Go to root
+  * Go to wireguard directory: `cd /etc/wireguard`
