@@ -10,3 +10,11 @@
   * chmod 400 /home/jack/aws-sec440-jack.pem
   * sudo ssh -i /home/jack/aws-sec440-jack.pem ubuntu@ec2-54-92-220-194.compute-1.amazonaws.com
 
+***
+
+## Configure Wireguard VPN:
+
+On both ubuntu peer and xubuntu-lan:
+* Install Wireguard: `sudo apt install wireguard`
+
+* Create keypair 
