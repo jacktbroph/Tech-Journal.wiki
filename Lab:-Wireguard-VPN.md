@@ -37,3 +37,5 @@ On both ubuntu peer and xubuntu-lan:
 * `ip link set wg0 up`
 
 ### Set xubuntu-lan as a peer:
+* Take the pub key on xubuntu-lan and paste it on aws-ubuntu:
+  * `wg set wg0 peer PUBLIC_KEY allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900`
