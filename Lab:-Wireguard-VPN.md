@@ -43,5 +43,5 @@ On both ubuntu peer and xubuntu-lan:
   * `wg set wg0 peer soC4uWiIkg8+I7qMfaLR3VgaLMYR2uSE5dBhOssJgGI= allowed-ips 10.0.101.1/32 endpoint ec2-54-92-220-194.compute-1.amazonaws.com:51900`
 
 ### AWS Rules:
-* Edit ubuntu security group
+* One AWS under the 'Network and Security' Tab on the left, edit ubuntu security group
 * Make sure the peer is set to TCP
