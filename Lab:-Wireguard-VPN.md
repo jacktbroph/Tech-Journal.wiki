@@ -20,19 +20,19 @@ On both ubuntu peer and xubuntu-lan:
 * Create Keypair:
   * Go to root
   * Go to wireguard directory: `cd /etc/wireguard`
-  * Create keypair `umask 077; wg genkey | tee privatekey | wg pubkey > publickey`
+  * Create keypair `umask 077; wg genkey | tee prKey | wg pubkey > puKey`
 
 ### Aws-ubuntu Interactive Configuration:
 * `ip link add wg0 type wireguard`
 * `ip addr add 10.0.101.1/24 dev wg0`
-* `wg set wg0 private-key privatekey`
+* `wg set wg0 private-key prKey`
 * `wg set wg0 listen-port 51900`
 * `ip link set wg0 up`
 
 ### xubuntu-lan Interactive Configuration:
 * `ip link add wg0 type wireguard`
 * `ip addr add 10.0.101.2/24 dev wg0`
-* `wg set wg0 private-key privatekey`
+* `wg set wg0 private-key prKey`
 * `wg set wg0 listen-port 51900`
 * `ip link set wg0 up`
 
