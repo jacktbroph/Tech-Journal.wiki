@@ -35,3 +35,5 @@ On both ubuntu peer and xubuntu-lan:
 * `wg set wg0 private-key privatekey`
 * `wg set wg0 listen-port 51900`
 * `ip link set wg0 up`
+
+### Set xubuntu-lan as a peer:
