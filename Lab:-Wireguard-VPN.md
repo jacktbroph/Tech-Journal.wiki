@@ -17,6 +17,7 @@
 On both ubuntu peer and xubuntu-lan:
 * Install Wireguard: `sudo apt install wireguard`
 
-* Create keypair:
+* Create Keypair:
   * Go to root
   * Go to wireguard directory: `cd /etc/wireguard`
+  * Create keypair `umask 077; wg genkey | tee privatekey | wg pubkey > publickey`
