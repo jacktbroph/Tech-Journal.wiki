@@ -5,3 +5,6 @@
 * Log into pippin using ftp
 * Change to the `upload` directory
 * Upload the file: `put chief.php`
+
+## Establish Weevely Session:
+* `
