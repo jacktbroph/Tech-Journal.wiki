@@ -65,6 +65,8 @@ On xubuntu-lan:
   * Add PostUp and PostDown rules to the file
 
 * Turn on forwarding for both systems
+  * `sysctl -w net.ipv4.ip_forward=1`
+  * `sysctl -p`
 
 ***
 
