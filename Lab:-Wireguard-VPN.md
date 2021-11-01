@@ -58,7 +58,7 @@ On both ubuntu peer and xubuntu-lan:
 
 On AWS:
 * Edit wg0.conf
-
+  * Add `10.0.5.100` to the `AllowedIPs`
 
 ***
 
