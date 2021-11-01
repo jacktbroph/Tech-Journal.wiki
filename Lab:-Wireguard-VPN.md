@@ -38,10 +38,16 @@ On both ubuntu peer and xubuntu-lan:
 
 ### Set xubuntu-lan as a peer:
 * Take the pub key on xubuntu-lan and paste it on aws-ubuntu:
-  * `wg set wg0 peer PUBLIC_KEY allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900`
+  * `wg set wg0 peer XUBUNTU_PUBLIC_KEY allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900`
 * Do the same for xubuntu-lan to the peer:
-  * `wg set wg0 peer soC4uWiIkg8+I7qMfaLR3VgaLMYR2uSE5dBhOssJgGI= allowed-ips 10.0.101.1/32 endpoint ec2-54-92-220-194.compute-1.amazonaws.com:51900`
+  * `wg set wg0 peer AWS_PUBLIC_KEY allowed-ips 10.0.101.1/32 endpoint ec2-54-92-220-194.compute-1.amazonaws.com:51900`
 
 ### AWS Rules:
 * One AWS under the 'Network and Security' Tab on the left, edit ubuntu security group
 * Make sure the peer is set to TCP
+
+### Configure wg0.conf on BOTH xubuntu-lan and AWS ubuntu:
+* Edit the wg0.conf file: `sudo nano /etc/wireguard/wg0.conf`
+* On both systems, add the IP address of that system
+* On ONLY xubuntu-lan add the `PersistantKeepAlive` line and set the value to `25`
+Below are links to copies of my wg0.conf files for both systems. (NOTE: I have removed any private/public keys from the copies for obvious reasons)
