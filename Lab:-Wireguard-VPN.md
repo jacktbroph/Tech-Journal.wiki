@@ -80,7 +80,7 @@ On xubuntu-lan:
 
 ***
 
-## Project Reflection
-This will include the page for my reflections for this project
+## Lab Reflection:
+This will include the page for my reflections for this lab
 
-* [[Project 1 Reflection]]
+* [[Wireguard Lab Reflection]]
