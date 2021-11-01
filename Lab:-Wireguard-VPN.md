@@ -7,8 +7,8 @@
     * Keypair is named `aws-sec440-jack`
 
 * Launch the instance:
-  * chmod 400 /home/jack/aws-sec440-jack.pem
-  * sudo ssh -i /home/jack/aws-sec440-jack.pem ubuntu@ec2-54-92-220-194.compute-1.amazonaws.com
+  * Set permissions for the .pem file: `chmod 400 /home/jack/aws-sec440-jack.pem`
+  * Ssh to AWS ubuntu: `sudo ssh -i /home/jack/aws-sec440-jack.pem ubuntu@ec2-54-92-220-194.compute-1.amazonaws.com`
 
 ***
 
