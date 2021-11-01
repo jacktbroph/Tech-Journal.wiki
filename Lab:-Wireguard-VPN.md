@@ -72,6 +72,15 @@ On xubuntu-lan:
 
 ***
 
+### Wireguard Configuration Files:
+
 * Below are links to copies of my final wg0.conf files for both systems. (NOTE: I have removed any private/public keys from the copies for obvious reasons)
   * [aws-ubuntu wg0.conf](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/aws-ubuntu/wg0.conf)
   * [xubuntu-lan wg0.conf](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/xubuntu-lan/wg0.conf)
+
+***
+
+## Project Reflection
+This will include the page for my reflections for this project
+
+* [[Project 1 Reflection]]
