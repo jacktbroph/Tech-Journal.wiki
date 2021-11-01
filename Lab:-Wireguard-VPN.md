@@ -64,7 +64,7 @@ On xubuntu-lan:
 * Edit wgo.conf:
   * Add PostUp and PostDown rules to the file
 
-
+* Turn on forwarding for both systems
 
 ***
 
