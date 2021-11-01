@@ -60,6 +60,12 @@ On AWS:
 * Edit wg0.conf
   * Add `10.0.5.100` to the `AllowedIPs`
 
+On xubuntu-lan:
+* Edit wgo.conf:
+  * Add PostUp and PostDown rules to the file
+
+
+
 ***
 
 * Below are links to copies of my wg0.conf files for both systems. (NOTE: I have removed any private/public keys from the copies for obvious reasons)
