@@ -50,7 +50,14 @@ On both ubuntu peer and xubuntu-lan:
 * Edit the wg0.conf file: `sudo nano /etc/wireguard/wg0.conf`
 * On both systems, add the IP address of that system
 * On ONLY xubuntu-lan add the `PersistentKeepAlive` line and set the value to `25`
+
+
+### Configure AWS to web01-jack via LAN forwarding:
+
+
+
+***
+
 * Below are links to copies of my wg0.conf files for both systems. (NOTE: I have removed any private/public keys from the copies for obvious reasons)
   * aws-ubuntu wg0.conf
   * xubuntu-lan wg0.conf
-
