@@ -52,6 +52,8 @@ On both ubuntu peer and xubuntu-lan:
 * On ONLY xubuntu-lan add the `PersistentKeepAlive` line and set the value to `25`
   * Links to both system's wg0.conf files will be provide at the end of the lab
 
+***
+
 ## Configure AWS to web01-jack via LAN forwarding:
 
 ### Configuration
