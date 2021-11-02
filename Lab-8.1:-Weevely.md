@@ -1,3 +1,6 @@
+## FTP to Pippin:
+* `ftp -i 10.0.5.25`
+
 ## Generate PHP Agent With Weevely:
 * `weevely generate PASSWORD ~/chief.php`
 
