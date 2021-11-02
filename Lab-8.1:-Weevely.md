@@ -12,5 +12,5 @@
 ***
 
 ## Reflection
-* Link to my reflection for this lab:
- * [Weevely Lab Reflection](https://github.com/jacktbroph/Tech-Journal/wiki/Lab-8.1:-Weevely-Reflection)
+Link to my reflection for this lab:
+* [Weevely Lab Reflection](https://github.com/jacktbroph/Tech-Journal/wiki/Lab-8.1:-Weevely-Reflection)
