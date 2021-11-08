@@ -1,4 +1,4 @@
-### AWS USERNAME: vocstartsoft/user1685794=jack.brophy@mymail.champlain.edu
+### AWS USERNAME: `vocstartsoft/user1685794=jack.brophy@mymail.champlain.edu`
 
 
 ## Configure AWS Ubuntu 20.04 Server:
