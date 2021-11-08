@@ -5,3 +5,4 @@
 * Install Python Virtual Environment: `sudo apt install python3.8-venv`
 * Create Virtual Env: `python3 -m venv venv`
 * Start venv: `source venv/bin/activate`
+* Install Wheel: `pip3 install wheel`
