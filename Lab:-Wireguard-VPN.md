@@ -1,3 +1,6 @@
+### AWS USERNAME: vocstartsoft/user1685794=jack.brophy@mymail.champlain.edu
+
+
 ## Configure AWS Ubuntu 20.04 Server:
 * On your AWS workbench, go to AWS Console
 * Create Ubuntu 20.04 Server
@@ -77,6 +80,7 @@ On xubuntu-lan:
 * Below are links to copies of my final wg0.conf files for both systems. (NOTE: I have removed any private/public keys from the copies for obvious reasons)
   * [aws-ubuntu wg0.conf](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/aws-ubuntu/wg0.conf)
   * [xubuntu-lan wg0.conf](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/xubuntu-lan/wg0.conf)
+
 
 ***
 
