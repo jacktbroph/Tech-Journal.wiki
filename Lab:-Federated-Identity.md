@@ -7,3 +7,9 @@
 * Start venv: `source venv/bin/activate`
 * Install Wheel: `pip3 install wheel`
 * Install requirements: `pip install -r Requirements.txt`
+
+***
+## Lab Reflection
+This will include the page for my reflections for this Lab
+
+* [[Federated Privacy Lab Reflection]]
