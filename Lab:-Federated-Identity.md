@@ -8,6 +8,9 @@
 * Install Wheel: `pip3 install wheel`
 * Install requirements: `pip install -r Requirements.txt`
 
+### Code:
+Here is a link to me oauth directory for sec440-lan:
+* [sec440-lan-oauth](https://github.com/jacktbroph/Tech-Journal/tree/master/SEC440/oauth-lab)
 ***
 ## Lab Reflection
 This will include the page for my reflections for this Lab
