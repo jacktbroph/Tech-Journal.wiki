@@ -7,6 +7,7 @@ On both web01 and web02:
   * `sudo yum install python-pip`
   * `sudo yum install python-devel`
 
-* Download venv package for Django: `sudo python3 -m install virtualenv`
+* Download venv package for Django: `sudo python3 -m pip install virtualenv`
 * Create a directory for the django project: `mkdir djangoDir`
 * Go to new directory: `cd djangoDir`
+
