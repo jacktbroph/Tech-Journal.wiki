@@ -5,5 +5,5 @@ On both web01 and web02:
   * `sudo yum install epel-release`
   * `sudo yum install python-pip`
   * `sudo yum install python-devel`
- Download venv package for Django: `sudo yum install virtualenv`
-* 
+
+* Download venv package for Django: `sudo pip install virtualenv`
