@@ -1,3 +1,5 @@
 ## Django Installation:
 
-* Download venv package for django: `sudo pip install virtualenv`
+On both web01 and web02:
+* Download venv package for Django: `sudo pip install virtualenv`
+* 
