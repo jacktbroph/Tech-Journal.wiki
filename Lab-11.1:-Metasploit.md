@@ -5,3 +5,7 @@
 * Show options: `options`
 * Set host: `set RHOST 10.0.5.23`
 * Set target uri: `set TARGETURI /cgi-bin/status`
+
+#### Payloads:
+* Show payloads: `show payloads`
+* Set payload: `set payload PAYLOAD`
