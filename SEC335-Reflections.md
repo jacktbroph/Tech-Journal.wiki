@@ -10,5 +10,8 @@ This is the page for my SEC-335 reflections.
 ### Week 5:
 * [[Lab 5.1: Password Guessing Reflection]]
 
+### Week 7:
+* [[Lab 7.1: Exploiting Pippin Reflection]]
+
 ### Week 8:
 * [[Lab 8.1: Weevely Reflection]]
