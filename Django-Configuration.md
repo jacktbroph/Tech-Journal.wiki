@@ -12,3 +12,4 @@ On both web01 and web02:
 * Go to new directory: `cd djangoDir`
 * Create a virtual environment: `virtual SEC440_jackenv`
 * Activate virtual environment: `source SEC440_jackenv/bin/activate`
+* Within the virtual environment, install Django: `sudo pip install django mysqlclient`
