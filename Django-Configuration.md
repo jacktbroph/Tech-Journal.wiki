@@ -10,4 +10,4 @@ On both web01 and web02:
 * Download venv package for Django: `sudo python3 -m pip install virtualenv`
 * Create a directory for the django project: `mkdir djangoDir`
 * Go to new directory: `cd djangoDir`
-
+* Create a virtual environment: `virtual SEC440_jackenv`
