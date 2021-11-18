@@ -13,4 +13,4 @@ On both web01 and web02:
 * Create a virtual environment: `virtual SEC440_jackenv`
 * Activate virtual environment: `source SEC440_jackenv/bin/activate`
 * Within the virtual environment, install Django: `sudo yum install python-django`
-* Start Django Project: `django-admin startproject SEC440_jackDjangoP1`
+* Start Django Project: `django-admin startproject SEC440_jackDjangoP1 .`
