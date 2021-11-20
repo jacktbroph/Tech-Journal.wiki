@@ -1,5 +1,7 @@
 This the page for my u(4-6) configuration.
 
+* MAKE SURE VM'S ARE CONFIGURED ON THE LAN!!!!!
+
 ## Create New Sudo User:
 * Create User: `adduser jack`
 * Elevate to Sudo: `usermod -aG sudo jack`
