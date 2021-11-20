@@ -1,6 +1,9 @@
 This is the page for my SEC-335 reflections.
 ***
 
+### Floating:
+* [[Assignment F.1: Home Pentesting Lab Reflection]]
+
 ### Week 1:
 * [[Activity 1.2: Host Discovery Reflection]]
 
