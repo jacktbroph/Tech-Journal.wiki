@@ -2,7 +2,7 @@
 Reference: https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
 
 ### Configure keepalived:
-On u1-3: 
+On u4-6: 
 * Install keepalived: `sudo apt-get install keepalived`
 * Create a configuration file: `sudo nano /etc/keepalived/keepalived.conf`
 * Below are links to my config files, set them accordingly:
