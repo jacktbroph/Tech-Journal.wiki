@@ -15,5 +15,7 @@ On both web01 and web02:
 
 ## Django Configuration:
 * Start Django Project: `django-admin startproject SEC440_jackDjangoP1 .`
-* sudo nano SEC440_jackDjangoP1/SEC440_jackDjangoP1/settings.py
-
+* Edit the setting.py file for this project: `sudo nano SEC440_jackDjangoP1/SEC440_jackDjangoP1/settings.py`
+* Below are links to the settings.py files for web01 and web02, make changes to the "DATABASES" section accordingly:
+  *
+  *
