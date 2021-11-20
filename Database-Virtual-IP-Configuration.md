@@ -11,4 +11,4 @@ On u(4-6):
   * [u6 keepalived conf file](https://github.com/jacktbroph/Tech-Journal/blob/master/SEC440/u6/keepalived.conf.copy)
 * My Virtual IP is: `10.0.5.247`
 
-* Start keepalived: `sudo service keepalived start`
+* Start keepalived service: `sudo service keepalived start`
