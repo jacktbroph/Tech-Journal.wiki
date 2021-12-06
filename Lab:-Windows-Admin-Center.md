@@ -8,3 +8,7 @@ Source: https://adamtheautomator.com/download-windows-admin-center/
   * `$msiArgs = @("/i", "$pwd\WAC.msi", "/qn", "/L*v", "log.txt", "SME_PORT=6516", "SSL_CERTIFICATE_OPTION=generate")`
   * `Start-Process msiexec.exe -Wait -ArgumentList $msiArgs`
 
+NOTE: If this does note work, try rebooting fs01!!!
+
+***
+
