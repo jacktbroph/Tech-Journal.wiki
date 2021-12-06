@@ -14,5 +14,7 @@ NOTE: If this does note work, try rebooting fs01!!!
 
 ## Add Extensions for AD and DNS on WAC:
 
-
+* In WAC:
+  * Go to Settings > Extensions
+  * In Extensions, install the 'Active Directory' and 'Domain Name Service' extensions
 
