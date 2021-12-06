@@ -22,3 +22,7 @@ Source: https://4sysops.com/archives/managing-active-directory-dns-and-dhcp-with
   * Go to Settings > Extensions
   * In Extensions, install the `Active Directory` and `DNS` extensions
 
+***
+
+## Fix Connection Error for wks01:
+
