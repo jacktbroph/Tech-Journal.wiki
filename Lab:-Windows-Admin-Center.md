@@ -26,3 +26,5 @@ Source: https://4sysops.com/archives/managing-active-directory-dns-and-dhcp-with
 
 ## Fix Connection Error for wks01:
 
+* On wks01:
+  * `Enable-PSRemoting -Force`
