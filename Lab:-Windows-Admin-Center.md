@@ -16,5 +16,5 @@ NOTE: If this does note work, try rebooting fs01!!!
 
 * In WAC:
   * Go to Settings > Extensions
-  * In Extensions, install the 'Active Directory' and 'DNS' extensions
+  * In Extensions, install the `Active Directory` and `DNS` extensions
 
