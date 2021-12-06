@@ -16,6 +16,7 @@ NOTE: If this does note work, try rebooting fs01!!!
 ***
 
 ## Add Extensions for AD and DNS on WAC:
+Source: https://4sysops.com/archives/managing-active-directory-dns-and-dhcp-with-windows-admin-center/
 
 * In WAC:
   * Go to Settings > Extensions
