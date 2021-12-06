@@ -25,6 +25,7 @@ Source: https://4sysops.com/archives/managing-active-directory-dns-and-dhcp-with
 ***
 
 ## Fix Connection Error for wks01:
+Source: https://stackoverflow.com/questions/42384177/allowing-winrm-in-the-windows-firewall
 
 * On wks01:
   * `Enable-PSRemoting -Force`
