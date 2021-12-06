@@ -12,3 +12,7 @@ NOTE: If this does note work, try rebooting fs01!!!
 
 ***
 
+## Add Extensions for AD and DNS on WAC:
+
+
+
