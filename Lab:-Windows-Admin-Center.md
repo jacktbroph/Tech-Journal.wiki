@@ -8,6 +8,9 @@ Source: https://adamtheautomator.com/download-windows-admin-center/
   * `$msiArgs = @("/i", "$pwd\WAC.msi", "/qn", "/L*v", "log.txt", "SME_PORT=443", "SSL_CERTIFICATE_OPTION=generate")`
   * `Start-Process msiexec.exe -Wait -ArgumentList $msiArgs`
 
+* Connect to WAC via browser:
+  * `https://10.0.5.7:443/`
+
 NOTE: If this does note work, try rebooting fs01!!!
 
 ***
