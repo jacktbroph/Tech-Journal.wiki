@@ -11,3 +11,6 @@ This is my page for Lab 12.1: Pivoting
 * On the firefox extension, go to 'options'
 * On the 'options' page, go to 'add'
 * Name the Proxy and change the type to `SOCKS5`
+* Set the proxy address to `127.0.0.1`
+* Set the port to `12345`
+* Save
