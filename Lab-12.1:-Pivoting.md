@@ -8,3 +8,6 @@ This is my page for Lab 12.1: Pivoting
 * `ssh -i aws/SEC335PivotPair.pem ubuntu@ec2-3-88-135-245.compute-1.amazonaws.com`
 
 # Configure FoxyProxy:
+* On the firefox extension, go to 'options'
+* On the 'options' page, go to 'add'
+* Name the Proxy and change the type to `SOCKS5`
