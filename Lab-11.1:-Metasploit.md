@@ -35,3 +35,9 @@
   * `echo root::0:0:root:/root:/bin/bash > /etc/passwd`
   * `su`
 
+***
+
+Reflection:
+Below is a link to my reflection for this lab
+
+* [[Lab 11.1: Metasploit Framework Reflection]]
