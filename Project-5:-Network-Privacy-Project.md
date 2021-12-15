@@ -1,3 +1,6 @@
 # Notes
 
-Ansible Reference: https://www.ansible.com/overview/how-ansible-works
+## Configuring Zerotier:
+
+* Download ZeroTier on xubuntu-wan:
+  * `curl -s https://install.zerotier.com | sudo bash`
