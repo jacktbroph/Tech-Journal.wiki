@@ -13,7 +13,7 @@
 
 ## Configuring Zerotier:
 
-#### Create a ZeroTier Netowrk:
+#### Create a ZeroTier Network:
 * Go to the ZeroTier Website and make an account:
 * Go to the 'Networks' page and create a new network titled 'SEC-440-Group-1`
 * Keep all of the defaults and click 'save'
