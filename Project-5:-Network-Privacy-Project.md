@@ -34,6 +34,11 @@
   * Click the checkbox next to the machines that you want to have access to the network, Once this is done those machines will all be able to connect with each other via the new ZeroTier Network.
   * Be sure to name the machines that you approve for the network.
 
+## Testing
+* Both systems joined to the ZeroTier VPN should have a new ip address allocated to the VPN ( Wan: 192.168.195.130, Lan: 192.168.195.126)
+* Using this IP in communication between the two systems will use the VPN too tunnel between the systems, `ssh jack@192.168.195.1[26/30]`
+* Using this service we can implement firewall rules to block SSH attempts from any other ips outside of the VPN's network ip
+
 ***
 
 ### Addresses and Information:
