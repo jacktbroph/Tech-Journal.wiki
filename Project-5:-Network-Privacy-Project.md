@@ -7,13 +7,26 @@
 * The connection between the exterior of the network (xUbuntu-WAN) and the interior (in this case xUbuntu-LAN) can possibly be piggybacked without a secured connection.
 
 ## The Solution (Post)
-* The solution to the problem proposed would be to create a secure tunnel between the two using some type of VPN or tunneling service, in this case we will be using the ZeroTier VPN service.
+* The solution to the problem proposed would be to create a secure tunnel between the two using some type of VPN or tunneling service, in this case we will be using the ZeroTier VPN service. The ZeroTier service provides security by requiring authorization for any machines that attempt to join.
 
 ## Configuring Zerotier:
 
-* Download ZeroTier on xubuntu-wan:
+#### Create a ZeroTier Netowrk:
+* Go to the ZeroTier Website and make an account:
+* Go to the 'Networks' page and create a new network titled 'SEC-440-Group-1`
+* Keep all of the defaults and click 'save'
+* View the new network and go to the 'Basics' tab:
+  * In this tab, there should be a code, this code will be used in order by our machines to join the network
+
+
+* Download ZeroTier on xubuntu-wan and xubuntu-lan:
   * `curl -s https://install.zerotier.com | sudo bash`
 
-* Add xubuntu-wan and xubuntu-wan to the ZeroTier network:
-  * On xubuntu-wan: `sudo zertier-cli join 12ac4a1e716bbc39`
+* Add xubuntu-wan and xubuntu-lan to the ZeroTier network:
+  * On xubuntu-wan: `sudo zerotier-cli join 12ac4a1e716bbc39`
 
+* Once a machine uses the code to connect to the network, they will need to be authorized by the admin via the website before they are able to join.
+* On the Zerotier website:
+  * Go to the SEC-440-Group-1 network and scroll down to the 'Members' tab
+  * There will be a section that contains all systems that have attempted to join using the network code
+  * Click the checkbox next to the machines that you want to have access to the network, Once this is done those machines will all be able to connect with each other via the new ZeroTier Network.
