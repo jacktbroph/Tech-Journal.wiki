@@ -38,5 +38,6 @@
 
 ### Addresses and Information:
 
-SEC-440-Group-1 Join Code: `12ac4a1e716bbc39`
-
+* SEC-440-Group-1 Join Code: `12ac4a1e716bbc39`
+* New xubuntu-wan ZeroTier Network Address: ``
+* New xubuntu-wan ZeroTier Network Address: ``
