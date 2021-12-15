@@ -9,6 +9,8 @@
 ## The Solution (Post)
 * The solution to the problem proposed would be to create a secure tunnel between the two using some type of VPN or tunneling service, in this case we will be using the ZeroTier VPN service. The ZeroTier service provides security by requiring authorization for any machines that attempt to join.
 
+***
+
 ## Configuring Zerotier:
 
 #### Create a ZeroTier Netowrk:
@@ -30,3 +32,9 @@
   * Go to the SEC-440-Group-1 network and scroll down to the 'Members' tab
   * There will be a section that contains all systems that have attempted to join using the network code
   * Click the checkbox next to the machines that you want to have access to the network, Once this is done those machines will all be able to connect with each other via the new ZeroTier Network.
+  * Be sure to name the machines that you approve for the network.
+
+***
+
+### Addresses and information:
+ 
