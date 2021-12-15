@@ -1,15 +1,16 @@
 
 ## VyOS Cleanup:
 
-!!!!!! MAKE SURE TO ADD THE OPT INTERFACE TO VYOS VM IN VMCENTER !!!!!!
+!!!!!! MAKE SURE TO ADD THE OPT INTERFACE TO VYOS VM IN VCENTER !!!!!!
 
 #### Delete VRRP:
   * `delete high-availability vrrp`
 
 
+
 ## Rocky Setup:
 
-!!!!!! MAKE SURE ROCKY VM IS SET TO THE OPT INTERFACE ON VMCENTER !!!!!!
+!!!!!! MAKE SURE ROCKY VM IS SET TO THE OPT INTERFACE ON VCENTER !!!!!!
 
 #### Network Configuration:
 * Go to nmtui: `sudo nmtui`
