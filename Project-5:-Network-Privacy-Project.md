@@ -14,5 +14,6 @@
 * Download ZeroTier on xubuntu-wan:
   * `curl -s https://install.zerotier.com | sudo bash`
 
-* Add xubuntu-wan to the ZeroTier network:
+* Add xubuntu-wan and xubuntu-wan to the ZeroTier network:
   * On xubuntu-wan: `sudo zertier-cli join 12ac4a1e716bbc39`
+
