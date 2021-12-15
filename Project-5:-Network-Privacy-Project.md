@@ -38,6 +38,6 @@
 
 ### Addresses and Information:
 
-* SEC-440-Group-1 Join Code: `12ac4a1e716bbc39`
+* SEC-440-Group-1 Join Code: `12ac4a1e716bbc39` (NOTE: Systems must still be authorized even if they use this code)
 * New xubuntu-wan ZeroTier Network Address: `192.168.195.130`
 * New xubuntu-lan ZeroTier Network Address: `192.168.195.126`
