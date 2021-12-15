@@ -1,5 +1,8 @@
 # Notes
 
+## Topic Description
+* This project deals with the problem of unsecure connections between two different devices on the network. The plan is to implement a VPN style service to secure these communications.
+
 ## The Problem (Pre)
 * The connection between the exterior of the network (xUbuntu-WAN) and the interior (in this case xUbuntu-LAN) can possibly be piggybacked without a secured connection.
 
