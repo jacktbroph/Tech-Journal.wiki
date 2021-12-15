@@ -36,5 +36,7 @@
 
 ***
 
-### Addresses and information:
- 
+### Addresses and Information:
+
+SEC-440-Group-1 Join Code: `12ac4a1e716bbc39`
+
