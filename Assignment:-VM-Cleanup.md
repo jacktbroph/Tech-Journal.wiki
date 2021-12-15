@@ -1,11 +1,13 @@
 
 ## VyOS Cleanup:
 
-* Delete VRRP:
+#### Delete VRRP:
   * `delete high-availability vrrp`
 
 
 ## Rocky Setup:
+
+!!!!!! MAKE SURE ROCKY VM IS SET TO THE OPT INTERFACE ON VMWARE !!!!!!
 
 #### Network Configuration:
 * Go to nmtui: `sudo nmtui`
