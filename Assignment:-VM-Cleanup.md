@@ -11,3 +11,5 @@
 * Go to nmtui: `sudo nmtui`
 * Change the hostname to `rocky01-jack`
 * Change the IP address to `10.0.6.100`
+* Change the default gateway and DNS to `10.0.6.1`
+* 
