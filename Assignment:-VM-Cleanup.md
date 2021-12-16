@@ -1,12 +1,15 @@
 
 ## VyOS Cleanup:
 
-!!!!!! MAKE SURE TO ADD THE OPT INTERFACE TO VYOS VM IN VCENTER !!!!!!
+!!!!!! MAKE SURE TO ADD THE NEW NETWORK ADAPTER FOR THE OPT INTERFACE TO VYOS VM IN VCENTER !!!!!!
 
 #### Delete VRRP:
-  * `delete high-availability vrrp`
+* `delete high-availability vrrp`
 
-
+#### Edit Interfaces:
+* Change eth1's address
+  * `delete interfaces ethernet eth1 address 10.0.5.2/24`
+  * `set interfaces ethernet eth1 address 10.0.5.1/24`
 
 ## Rocky Setup:
 
